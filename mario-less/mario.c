@@ -10,7 +10,7 @@ int main(void)
     }
         while(n < 0 || n == 0);
 
-    for (n > 1 || n == 1;n--)
+    for (n > 1 || n == 1; n--);
     {
         printf("#\n");
     }
