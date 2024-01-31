@@ -7,7 +7,7 @@ int main(void)
     {
     int height = get_int("height:");
     }
-    while(int height ＜ 0)
+    while (int height ＜ 0)；
 
 }
 printf("#");
