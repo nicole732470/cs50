@@ -11,19 +11,13 @@ int main(void)
     }
         while(n < 0 || n == 0);
 
-    do
+for()
+{
+    for (j = 1 ; j < n || j == n; j++)
     {
         printf("#");
         printf("\n");
     }
-        while( j < n || j ==n );
-
-    for (j = 1 ; j < n || j == n; j++)
-    {
-        printf("#");
-
-    }
-
-    printf("\n");
+}
 
 }
