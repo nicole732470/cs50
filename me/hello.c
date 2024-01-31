@@ -3,6 +3,6 @@
 
 int main <void>
 {
-    get_string="what is your name?"
-    printf(hello,)
+    string n = get_string("What's your name?")
+    printf("hello,n")
 }
