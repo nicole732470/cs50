@@ -12,7 +12,7 @@ int main(void)
         while(n < 0 || n == 0);
     for( ; n == 0 ; n--)
     {
-    for (j = 1 ; j < n || j == n; j++)
+    for (j = n-1 ; j < n || j == n; j++)
     {
         printf("#");
         printf("\n");
