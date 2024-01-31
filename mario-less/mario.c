@@ -14,7 +14,7 @@ int main(void)
     {
         printf("#\n");
     }
-        while()
+        while(n > 1 || n == 1);
 }
 
 }
