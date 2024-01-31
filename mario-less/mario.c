@@ -9,12 +9,10 @@ int main(void)
         n = get_int("height:");
     }
         while(n < 0 || n == 0);
-{
-    do
+
+    for (n > 1 || n == 1;n--)
     {
         printf("#\n");
     }
-        while(n > 1 || n == 1);
-}
 
 }
