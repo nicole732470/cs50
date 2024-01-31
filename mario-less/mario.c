@@ -1,7 +1,7 @@
 #include <cs50.h>
 #include <stdio.h>
 
-int height(int n);
+int n;
 
 int main(void)
 {
