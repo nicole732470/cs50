@@ -7,9 +7,9 @@ int main(void)
 {
     do
     {
-    int (n) = get_int("height:");
+    int n = get_int("height:");
     }
-    while (n < 0 || n = 0)
+    while (n < 0 || n == 0)
 
 printf("#");
 }
