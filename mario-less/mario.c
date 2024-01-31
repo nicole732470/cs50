@@ -11,11 +11,8 @@ int main(void)
     }
         while(n < 0 || n == 0);
 
-    do
-    {
-        j = 1; j<n ;j++
-    }
-    while(j = n);
+    for (j = 1 ; j < n ; j++)
+
 
     for (;  n > 1 || n == 1; n--)
     {
