@@ -6,9 +6,15 @@ int main(void)
 {
     do
     {
-    n = get_int("height:");
+        n = get_int("height:");
     }
-    while(n < 0 || n == 0);
+        while(n < 0 || n == 0);
+{
+    do
+    {
+        printf("#\n");
+    }
+        while()
+}
 
-printf("#");
 }
