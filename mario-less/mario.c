@@ -3,8 +3,11 @@
 
 int main(void)
 {
+    do
+    {
     int height = get_int("height:");
+    }
+    while(int height ＜ 0)
 
-    
 }
 printf("#");
