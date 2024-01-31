@@ -1,13 +1,15 @@
 #include <cs50.h>
 #include <stdio.h>
 
+height (n);
+
 int main(void)
 {
     do
     {
-    int height = get_int("height:");
+    int (n) = get_int("height:");
     }
-    while (height < 0 || height = 0)
+    while (n < 0 || n = 0)
 
 printf("#");
 }
