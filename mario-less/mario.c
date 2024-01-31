@@ -10,6 +10,10 @@ int main(void)
     }
         while(n < 0 || n == 0);
 
+    do
+    {
+        j = n-1
+    }
     for (;  n > 1 || n == 1; n--)
     {
         printf("#");
