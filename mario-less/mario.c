@@ -2,6 +2,7 @@
 #include <stdio.h>
 
 int n;
+int j;
 int main(void)
 {
     do
@@ -10,7 +11,7 @@ int main(void)
     }
         while(n < 0 || n == 0);
 
-    for( n=1; n < n+1 ; n++)
+    for( j=1; j < n+1 ; n++)
     {
         printf("#");
         printf("\n");
