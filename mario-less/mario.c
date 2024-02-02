@@ -11,7 +11,7 @@ int main(void)
     }
         while(n < 0 || n == 0);
 
-    for( j=1; j < n+1 ; n++)
+    for( j=1; j < n ; j++)
     {
         printf("#");
         printf("\n");
