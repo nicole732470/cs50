@@ -19,6 +19,6 @@ int main(void)
         }
             while( j > n || j==n );
 
-        printf("#/n");
+        printf("#\n");
     }
 }
