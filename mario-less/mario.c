@@ -13,7 +13,7 @@ int main(void)
 
     for( j=1; j < n ; j++)
     {
-        while ( j >1 )
+        for ( j >1 )
         {
             printf("#");
         }
