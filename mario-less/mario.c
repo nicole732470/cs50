@@ -17,7 +17,7 @@ int main(void)
         {
             printf("#");
         }
-            while(j>1);
+            while(j<n);
 
         printf("#/n");
     }
