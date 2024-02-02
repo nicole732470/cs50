@@ -13,10 +13,12 @@ int main(void)
 
     for( j=1; j < n ; j++)
     {
-        for(n-1)
+        do
         {
-        printf("#");
+            printf("#");
         }
+            while(j>1);
+
         printf("#/n");
     }
 }
