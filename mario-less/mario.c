@@ -23,3 +23,5 @@ int main(void)
         printf("#\n");
     }
 }
+
+print_row(int length)
