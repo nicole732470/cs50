@@ -22,9 +22,8 @@ int main(void)
 
     int dimes;
     do
-    dimes = 0;
     {
-       dimes++;
+       dimes = 0; dimes++;
        cents = cents - 10;
     }
     while ( cents >= 10 );
