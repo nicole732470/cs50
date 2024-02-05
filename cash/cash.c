@@ -12,9 +12,11 @@ int main(void)
 {
     do
     {
-       a = get_int("Change owed:");
+       cents = get_int("Change owed:");
     }
-    while(a<1);
+    while ( cents < 0 );
+
+
 
     a = q * 25 + d * 10 + n * 5 + p * 1;
     j = q + d + n + p;
