@@ -12,7 +12,7 @@ int main(void)
 {
     do
     {
-       a = get_float("Change owed:");
+       a = get_int("Change owed:");
     }
     while(a<1);
 
