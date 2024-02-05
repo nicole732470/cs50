@@ -2,7 +2,7 @@
 #include <stdio.h>
 
 int n;
-void print_row(int length);
+void print_row(int spaces, int length);
 
 int main(void)
 {
@@ -18,7 +18,7 @@ int main(void)
     }
 }
 
-void print_row(int length)
+void print_row(int spaces, int length)
 {
     for (int i=0; i < length; i++)
     {
