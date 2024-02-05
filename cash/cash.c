@@ -21,7 +21,7 @@ int main(void)
     printf("%d\n", quarters);
 
     int dimes;
-    dimes = -1;
+    dimes = 0;
     do
     {
        dimes++;
