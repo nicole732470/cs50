@@ -15,10 +15,11 @@ int main(void)
 
     for(i=0; i<n; i++)
     {
-    print_row(n);
+        for()
+        {
+            print_row(n);
+        }
     }
-
-
 }
 
 void print_row(int length)
