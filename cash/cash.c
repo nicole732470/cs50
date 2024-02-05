@@ -11,7 +11,7 @@ int main(void)
     while ( cents < 0 );
 
     int quarters;
-    quarters = 0; 
+    quarters = 0;
     do
     {
        quarters++;
@@ -19,4 +19,14 @@ int main(void)
     }
     while ( cents >= 25 );
     printf("%d\n", quarters);
+
+    int dimes;
+    dimes = 0;
+    do
+    {
+       dimes++;
+       cents = cents - 10;
+    }
+    while ( cents >= 10 );
+    printf("%d\n", dimes);
 }
