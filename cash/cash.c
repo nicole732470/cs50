@@ -10,15 +10,10 @@ int main(void)
     }
     while(a<1);
 
-    int j;
-    int q;
-    int d;
-    int n;
-    int p;
+    int j = int q + int d + int n + int p;
+    a = q * 25 + d * 10 + n * 5 + p * 1;
 
     printf ( "%d\n", j );
-    j = q + d + n + p;
-    a = q * 25 + d * 10 + n * 5 + p * 1;
 }
 
 
