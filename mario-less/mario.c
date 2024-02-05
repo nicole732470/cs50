@@ -24,4 +24,10 @@ int main(void)
     }
 }
 
-print_row(int length)
+void print_row(int length);
+{
+    for()
+    {
+        printf("#");
+    }
+}
