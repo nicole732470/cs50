@@ -13,6 +13,7 @@ int main(void)
     }
     while(n < 0 || n == 0);
 
+    for( int i=0)
     print_row(n);
 
 }
