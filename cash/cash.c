@@ -11,9 +11,10 @@ int main(void)
     while ( cents < 0 );
 
     int quarters;
+    quarters = 0; 
     do
     {
-       quarters = 0; quarters++;
+       quarters++;
        cents = cents - 25;
     }
     while ( cents >= 25 );
