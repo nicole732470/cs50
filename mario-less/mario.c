@@ -13,14 +13,13 @@ int main(void)
     }
     while(n < 0 || n == 0);
 
-    print_row(height);
+    print_row(n);
 
 }
 
 void print_row(int length);
-{
-    for(i=0;i<length;i++)
+
+    for ( i=0; i < length; i++)
     {
         printf("#");
     }
-}
