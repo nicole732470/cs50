@@ -1,13 +1,15 @@
 #include <cs50.h>
 #include <stdio.h>
 
+int n;
+int i;
 void print_row(int length);
 
 int main(void)
 {
     do
     {
-        n = get_int("height:");
+        int n = get_int("height:");
     }
     while(n < 0 || n == 0);
 
