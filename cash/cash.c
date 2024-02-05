@@ -18,6 +18,7 @@ int main(void)
 
 int calculate_quarters(int cents);
     
+    return quarters;
 
     a = q * 25 + d * 10 + n * 5 + p * 1;
     j = q + d + n + p;
