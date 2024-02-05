@@ -12,12 +12,12 @@ int main(void)
 {
     do
     {
-       a = get_int("Change owed:");
+       a = get_float("Change owed:");
     }
     while(a<1);
 
-    j = q + d + n + p;
     a = q * 25 + d * 10 + n * 5 + p * 1;
+    j = q + d + n + p;
 
     printf ( "%d\n", j );
 }
