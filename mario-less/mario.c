@@ -23,7 +23,7 @@ void print_row(int spaces, int length)
     {
     for(int i=n; i > spaces; i--)
     {
-        printf("*");
+        printf("\t");
     }
     for (int i=0; i < length; i++)
     {
