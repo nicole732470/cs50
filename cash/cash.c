@@ -3,15 +3,20 @@
 
 int main(void)
 {
-    int n;
+    int a;
     do
     {
-       n = get_int("Change owed:");
+       a = get_int("Change owed:");
     }
-    while(n<1);
+    while(a<1);
 
-    printf ( "%s\j", j );
+    int j;
+    int q;
+    int d;
+    int n;
+    int p;
+    printf ( "%s\n", j );
     j = q + d + n + p
 }
 
-n == q * 25 + d * 10 + n * 5 + p * 1
+a == q * 25 + d * 10 + n * 5 + p * 1
