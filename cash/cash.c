@@ -11,6 +11,6 @@ int main(void)
     while(n<1);
 
     printf ( "%s\j", j );
-    j==
+    j== quarters + dimes + nickels + pennies
 }
 
