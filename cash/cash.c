@@ -15,8 +15,10 @@ int main(void)
     int d;
     int n;
     int p;
-    printf ( "%s\n", j );
-    j = q + d + n + p
+
+    printf ( "%d\n", j );
+    j = q + d + n + p;
+    a = q * 25 + d * 10 + n * 5 + p * 1;
 }
 
-a == q * 25 + d * 10 + n * 5 + p * 1
+
