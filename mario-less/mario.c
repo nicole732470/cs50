@@ -21,7 +21,7 @@ int main(void)
 void print_row(int spaces, int length)
 {
     {
-    for(int i=n; i > spaces; i--)
+    for(int i=n-2; i > spaces; i--)
     {
         printf(" ");
     }
