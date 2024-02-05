@@ -2,5 +2,12 @@
 #include <stdio.h>
 
 int main(void)
+{
+    int n;
+    do
+    {
+       n = get_int("Change owed:");
+    }
+    while(n<1);
+}
 
-int n = get_int("Change owed:")
