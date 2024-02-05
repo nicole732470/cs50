@@ -16,7 +16,6 @@ int main(void)
     }
     while(a<1);
 
-    int q = a/25
     a = q * 25 + d * 10 + n * 5 + p * 1;
     j = q + d + n + p;
 
