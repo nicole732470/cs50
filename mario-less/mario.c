@@ -19,8 +19,10 @@ int main(void)
 
 void print_row(int length);
 int main(void)
+int i;
+
 {
-    for ( i=0; i < length; i++)
+    for (int i=0; i < length; i++)
     {
         printf("#");
     }
