@@ -18,7 +18,7 @@ int main(void)
 
 int calculate_quarters(int cents);
     while( )
-    quarters = 0 ; quarters++; 
+    quarters = 0 ; quarters++;  
     cents = cents - 25
     return quarters;
 
