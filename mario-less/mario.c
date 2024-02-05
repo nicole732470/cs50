@@ -9,8 +9,9 @@ int main(void)
     {
         n = get_int("height:");
     }
-        while(n < 0 || n == 0);
+    while(n < 0 || n == 0);
 
+    print_row(height);
 
 }
 
