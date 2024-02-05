@@ -14,7 +14,7 @@ int main(void)
 
     for(int i=0; i<n; i++)
     {
-        print_row(n,i+1);
+        print_row(n-1,i+1);
     }
 }
 
