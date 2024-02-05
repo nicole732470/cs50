@@ -12,13 +12,26 @@ int main(void)
 {
     do
     {
-       cents = get_int("Change owed:");
+       cents = get_int("Change owed:"
+
+
+
+
+
+
+
+
+
+
+
+
+       );
     }
     while ( cents < 0 );
 
 int calculate_quarters(int cents);
     while( )
-    quarters = 0 ; quarters++;  
+    quarters = 0 ; quarters++;
     cents = cents - 25
     return quarters;
 
