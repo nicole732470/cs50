@@ -13,18 +13,6 @@ int main(void)
     do
     {
        cents = get_int("Change owed:"
-
-
-
-
-
-
-
-
-
-
-
-
        );
     }
     while ( cents < 0 );
