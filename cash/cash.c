@@ -9,5 +9,8 @@ int main(void)
        n = get_int("Change owed:");
     }
     while(n<1);
+
+    printf ( "%s\j", j );
+    j==
 }
 
