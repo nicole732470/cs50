@@ -20,10 +20,6 @@ int main(void)
 
 void print_row(int length);
 
-int i;
-
-int main(void)
-
 {
     for (int i=0; i < length; i++)
     {
