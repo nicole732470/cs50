@@ -14,7 +14,7 @@ int main(void)
 
     for(int i=0; i<n; i++)
     {
-        print_row(i+1);
+        print_row(i,i+1);
     }
 }
 
@@ -22,6 +22,7 @@ void print_row(int spaces, int length)
 {
     for (int i=0; i < length; i++)
     {
+        printf(" ")
         printf("#");
     }
     printf("\n");
