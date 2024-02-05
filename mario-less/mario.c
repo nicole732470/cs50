@@ -1,9 +1,7 @@
 #include <cs50.h>
 #include <stdio.h>
 
-int n;
-int j;
-int k;
+void print_row(int length);
 
 int main(void)
 {
@@ -13,20 +11,12 @@ int main(void)
     }
         while(n < 0 || n == 0);
 
-    for( j=1; j < n ; j++)
-    {
-        for ( j=1; j >1; )
-        {
-            printf("#");
-        }
 
-        printf("#\n");
-    }
 }
 
 void print_row(int length);
 {
-    for()
+    for(i=0;i<length;i++)
     {
         printf("#");
     }
