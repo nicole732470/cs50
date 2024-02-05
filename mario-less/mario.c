@@ -3,6 +3,8 @@
 
 int n;
 int j;
+int k;
+
 int main(void)
 {
     do
@@ -13,7 +15,7 @@ int main(void)
 
     for( j=1; j < n ; j++)
     {
-        for ( j >1 )
+        for ( j=1; j >1; )
         {
             printf("#");
         }
