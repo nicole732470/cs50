@@ -14,13 +14,14 @@ int main(void)
 
     for(int i=0; i<n; i++)
     {
-        print_row(n-i,i+1);
+        print_row(n,i+1);
     }
 }
 
 void print_row(int spaces, int length)
 {
-    for(int i=n; i < spaces; i--)
+    {
+     for(int i=n; i < spaces; i--)
     {
         printf("*");
     }
@@ -28,5 +29,7 @@ void print_row(int spaces, int length)
     {
         printf("#");
     }
+    }
+   
     printf("\n");
 }
