@@ -17,5 +17,5 @@ int main(void)
        cents = cents - 25;
     }
     while ( cents >= 25 );
-    printf(".%d/n", quarters);
+    printf("%d\n", quarters);
 }
