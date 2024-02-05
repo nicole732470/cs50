@@ -2,7 +2,6 @@
 #include <stdio.h>
 
 int n;
-int i;
 void print_row(int length);
 
 int main(void)
@@ -13,7 +12,7 @@ int main(void)
     }
     while(n < 0 || n == 0);
 
-    for(i=0; i<n; i++)
+    for(int i=0; i<n; i++)
     {
         print_row(i+1);
     }
@@ -21,7 +20,7 @@ int main(void)
 
 void print_row(int length)
 {
-    for (i=0; i < length; i++)
+    for (int i=0; i < length; i++)
     {
         printf("#");
     }
