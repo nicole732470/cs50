@@ -20,9 +20,12 @@ int main(void)
 
 void print_row(int spaces, int length)
 {
+    for(int i=n; i < spaces; i--)
+    {
+        printf("*");
+    }
     for (int i=0; i < length; i++)
     {
-        printf("*")；
         printf("#");
     }
     printf("\n");
