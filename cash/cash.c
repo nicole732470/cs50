@@ -17,7 +17,6 @@ int main(void)
        quarters++;
        cents = cents - 25;
     }
-    return quarters;
 
     int dimes;
     dimes = 0;
@@ -26,7 +25,6 @@ int main(void)
        dimes ++;
        cents = cents - 10;
     }
-    return dimes;
 
     int nickels;
     nickels = 0;
@@ -35,7 +33,6 @@ int main(void)
        nickels ++;
        cents = cents - 5;
     }
-    return nickels;
 
     int pennies;
     pennies = 0;
@@ -44,7 +41,6 @@ int main(void)
        pennies ++;
        cents = cents - 1;
     }
-    return pennies;
 
     printf("%d\n", quarters + dimes + nickels + pennies);
 }
