@@ -35,7 +35,7 @@ int main(void)
        nickels ++;
        cents = cents - 5;
     }
-    return nickles;
+    return nickels;
 
     int pennies;
     pennies = 0;
@@ -46,5 +46,5 @@ int main(void)
     }
     return pennies;
 
-    printf(quarters+dimes+nickels+pennies)
+    printf("%d\n", quarters + dimes + nickels + pennies);
 }
