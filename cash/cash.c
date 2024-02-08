@@ -17,14 +17,14 @@ int main(void)
        quarters++;
        cents = cents - 25;
     }
-    printf("%d\n", quarters);
+    return quarters;
 
     int dimes;
     dimes = 0;
-    while(cents >= 25)
+    while(cents >= 10)
     {
-       quarters++;
-       cents = cents - 25;
+       dimes ++;
+       cents = cents - 10;
     }
-    printf("%d\n", quarters);
+    return dimes;
 }
