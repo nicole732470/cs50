@@ -27,4 +27,24 @@ int main(void)
        cents = cents - 10;
     }
     return dimes;
+
+    int nickels;
+    nickels = 0;
+    while(cents >= 5)
+    {
+       nickels ++;
+       cents = cents - 5;
+    }
+    return nickles;
+
+    int pennies;
+    pennies = 0;
+    while(cents >= 1)
+    {
+       pennies ++;
+       cents = cents - 1;
+    }
+    return pennies;
+
+    printf(quarters+dimes+nickels+pennies)
 }
