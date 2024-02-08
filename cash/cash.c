@@ -9,26 +9,14 @@ int main(void)
        cents = get_int("Change owed:");
     }
     while ( cents < 0 );
-
+    
     int quarters;
-    quarters = -1;
-    do
+    quarters = 0;
+    while(cents >= 25)
     {
        quarters++;
        cents = cents - 25;
     }
-    while ( cents >= 25 );
     printf("%d\n", quarters);
 
-    int dimes;
-    dimes = 0;
-    cents = cents - 25 * quarters;
-
-    do
-    {
-       dimes++;
-       cents = cents - 10;
-    }
-    while ( cents >= 10 );
-    printf("%d\n", dimes);
 }
