@@ -21,9 +21,10 @@ int main(void)
     printf("%d\n", quarters);
 
     int dimes;
+    dimes = 0; 
     do
     {
-       dimes = 0; dimes++;
+       dimes++;
        cents = cents - 10;
     }
     while ( cents >= 10 );
