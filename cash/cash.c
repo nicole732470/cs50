@@ -11,7 +11,7 @@ int main(void)
     while ( cents < 0 );
 
     int quarters;
-    quarters = 0;
+    quarters = -1;
     do
     {
        quarters++;
@@ -23,7 +23,7 @@ int main(void)
     int dimes;
     dimes = 0;
     cents = cents - 25 * quarters;
-    
+
     do
     {
        dimes++;
