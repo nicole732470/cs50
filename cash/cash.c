@@ -22,7 +22,8 @@ int main(void)
 
     int dimes;
     dimes = 0;
-    cents = cents - 25 * quarters
+    cents = cents - 25 * quarters;
+    
     do
     {
        dimes++;
