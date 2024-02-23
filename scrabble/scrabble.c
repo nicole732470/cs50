@@ -12,6 +12,6 @@ int main (void)
     int score1 = compute_score(word1);
     int score2 = compute_score(word2);
 
-    if (int score1 == int score2)
+
     printf("Tie!/n")；
 }
