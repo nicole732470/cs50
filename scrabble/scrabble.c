@@ -25,7 +25,7 @@ int main (void)
 
 int compute_score(string word)
 int score[n] = 0;
-for(int n=0, )
+for(int n=0, len=strlen(word), n < len, n++);
 {
     score(word) = POINTS[word[n]]
 }
