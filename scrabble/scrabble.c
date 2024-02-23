@@ -3,6 +3,7 @@
 #include <ctype.h>
 #include <string.h>
 
+
 int main (void)
 {
     string word1 = get_string("Player 1");
