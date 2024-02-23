@@ -5,9 +5,9 @@
 
 int main (void)
 {
-    string word1 = get string("Player 1");
-    string word2 = get string("Player 2");
+    string word1 = get_string("Player 1");
+    string word2 = get_string("Player 2");
 
-    if int word1 == int word2
+    if (int word1 == int word2);
     printf("Tie!/n")；
 }
