@@ -29,3 +29,4 @@ for(int n=0, len = strlen(word), n < len, n++);
 {
     score[i] = POINTS[word[n]]
 }
+return score;
