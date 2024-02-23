@@ -8,5 +8,6 @@ int main (void)
     string word1 = get string("Player 1");
     string word2 = get string("Player 2");
 
-    if word1 == word2
+    if int word1 == int word2
+    printf("Tie!/n")；
 }
