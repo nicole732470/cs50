@@ -24,6 +24,8 @@ int main (void)
 }
 
 int compute_score(string word)
+int score[n] = 0;
+
 {
     word[]
 }
