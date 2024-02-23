@@ -23,9 +23,9 @@ int main (void)
     printf("Tie!/n");
 }
 
-int compute_score(string word[i]);
-int score[i] = 0;
-for(int n=0, len = strlen(word), n < len, n++);
+int compute_score(string word);
+int score = 0;
+for(int n=0, len = strlen(word), n < len, n++)
 {
     score[i] = POINTS[word[n]]
 }
