@@ -28,15 +28,26 @@ int compute_score(string word)
     int score = 0;
     for (int n = 0, len = strlen(word); n < len; n++)
     {
-        if(isalpha())
-        if (islower(word[n]))
-        {
-            score += POINTS[word[n]- 'a'];
-        }
-        else if (issupper(word[n]))
-        {
-            score += POINTS[word[n]- 'A'];
-        }
+        if(isalpha(word[n]))
+        (
+            if (islower(word[n]))
+            {
+                score += POINTS[word[n]- 'a'];
+            }
+            else if (issupper(word[n]))
+            {
+                score += POINTS[word[n]- 'A'];
+            }
+
+            if (islower(word[n]))
+            {
+                score += POINTS[word[n]- 'a'];
+            }
+            else if (issupper(word[n]))
+            {
+                score += POINTS[word[n]- 'A'];
+            }
+       )
     }
     return score;
 }
