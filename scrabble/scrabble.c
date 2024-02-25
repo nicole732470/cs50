@@ -30,11 +30,11 @@ int compute_score(string word)
     {
         if islower(word[n])
         {
-            score = POINTS[word[n]- 'a'];
+            score = POINTS[word[n]- 'a'] + score;
         }
         else if issupper(word[n])
         {
-            score = POINTS[word[n]- 'A'];
+            score = POINTS[word[n]- 'A'] + score;
         }
 
     }
