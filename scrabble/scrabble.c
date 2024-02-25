@@ -29,7 +29,9 @@ int compute_score(string word)
     for (int n = 0, len = strlen(word); n < len; n++)
     {
         if(isalpha(word[n]))
-        (
+        {
+            
+        }
             if (islower(word[n]))
             {
                 score += POINTS[word[n]- 'a'];
