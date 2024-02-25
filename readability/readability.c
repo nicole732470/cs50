@@ -4,4 +4,4 @@
 
 int main(void)
 
-strlen
+len=strlen()
