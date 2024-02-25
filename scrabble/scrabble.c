@@ -38,7 +38,6 @@ int compute_score(string word)
             {
                 score += POINTS[word[n]- 'A'];
             }
-
             if (islower(word[n]))
             {
                 score += POINTS[word[n]- 'a'];
@@ -47,8 +46,7 @@ int compute_score(string word)
             {
                 score += POINTS[word[n]- 'A'];
             }
-       )
+        }
     }
     return score;
 }
-
