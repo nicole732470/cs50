@@ -30,8 +30,6 @@ int compute_score(string word)
     {
         if(isalpha(word[n]))
         {
-            
-        }
             if (islower(word[n]))
             {
                 score += POINTS[word[n]- 'a'];
