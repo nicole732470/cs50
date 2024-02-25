@@ -28,11 +28,11 @@ int compute_score(string word)
     int score = 0;
     for (int n = 0, len = strlen(word); n < len; n++)
     {
-        if islower(word[])
+        if islower(word[n])
         {
             score = POINTS[word[n]- 'a'];
         }
-        else if issupper(word[])
+        else if issupper(word[n])
         {
             score = POINTS[word[n]- 'A'];
         }
