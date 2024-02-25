@@ -6,7 +6,7 @@
 
 int main(void)
 {
-    text = get_string("Prompt:")
-    
+    string text = get_string("Prompt:")
+
 }
 len=strlen()
