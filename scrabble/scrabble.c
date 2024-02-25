@@ -39,7 +39,6 @@ int compute_score(string word)
                 score += POINTS[word[n]- 'A'];
             }
         }
-        else score += 0;
     }
     return score;
 }
