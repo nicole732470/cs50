@@ -28,7 +28,7 @@ int compute_score(string word)
     int score = 0;
     for (int n = 0, len = strlen(word); n < len; n++)
     {
-         score[i] = POINTS[word[n]]
+         score = POINTS[word[n]]
     }
     return score;
 }
