@@ -33,6 +33,9 @@ int compute_score(string word)
             score = POINTS[word[n]- 'a'];
         }
         else if issupper(word[])
+        {
+            score = POINTS[word[n]- 'A'];
+        }
 
     }
     return score;
