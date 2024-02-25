@@ -28,9 +28,11 @@ int compute_score(string word)
     int score = 0;
     for (int n = 0, len = strlen(word); n < len; n++)
     {
-        isalpha(word[n])
+        if(isalpha(word[n]))
+        score = 0
+        
     }
-    
+
     {
         if (islower(word[n]))
         {
