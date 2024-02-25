@@ -28,6 +28,7 @@ int compute_score(string word)
     int score = 0;
     for (int n = 0, len = strlen(word); n < len; n++)
     {
+        if 
          score = POINTS[word[n]- 'a'];
     }
     return score;
