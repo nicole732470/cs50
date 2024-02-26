@@ -10,7 +10,7 @@ int main(void)
 {
     string text = get_string("Text:");
     int Grade = calculate_Grade(text);
-    if(Grade > 16)
+    if (Grade > 16)
     {
         printf("Grade 16+\n");
     }
@@ -60,5 +60,6 @@ int calculate_Grade(string text)
     float L = (float) letter/ (float) word * 100;
     float S = (float) sentence/ (float) word * 100;
     float X = 0.0588 * L - 0.296 * S -15.8;
+    printf("L: %f, S: %f\n", L, S); // Print values of L and S
     return (int) round(X);
 }
