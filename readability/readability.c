@@ -28,8 +28,7 @@ int main(void)
 
 int calculate_Grade(string text)
 {
-    int L = strlen(text)
-
+    int L = strlen(text);
     return int L
 }
 len =strlen()
