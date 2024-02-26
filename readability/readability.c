@@ -47,7 +47,8 @@ int calculate_Grade(string text)
     int letter = 0;
     for(int l = 0; l < strlen(text); l++)
     {
-        if letter
+        if isalpha(letter)
+        letter = letter + 1
     }
 
 
