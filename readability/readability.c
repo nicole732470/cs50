@@ -32,7 +32,11 @@ int calculate_Grade(string text)
     return int L
 
     int w = 0;
-    for(int w=0; w< w++)
+    for(int W=0; W<int L; W++)
+    {
+        if text[]=' '
+        
+    }
 }
 len =strlen()
 index = 0.0588 * L - 0.296 * S - 15.8
