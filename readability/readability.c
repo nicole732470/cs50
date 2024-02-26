@@ -53,5 +53,5 @@ int calculate_Grade(string text)
     float L = 100/(letter/word);
     float S = 100/(word/sentence);
     float X = 0.0588 * L - 0.296 * S -15.8
-    printf ("Grade:%i\n",i = (int) round(float X));
+    return (int) round(float X));
 }
