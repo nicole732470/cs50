@@ -37,7 +37,7 @@ int calculate_Grade(string text)
     int sentence = 0;
     for(int s = 0; s < strlen(text); s++)
     {
-        if (text[word]='.'||'!'||'?')
+        if (text[word] == '.' || text[word] == '!' || text[word] == '?')
         sentence = sentence + 1;
     }
     return sentence;
@@ -52,6 +52,6 @@ int calculate_Grade(string text)
 
     float L = 100/(letter/word);
     float S = 100/(word/sentence);
-    float X = 0.0588 * L - 0.296 * S -15.8
-    return (int) round(float X));
+    float X = 0.0588 * L - 0.296 * S -15.8;
+    return (int) round(X);
 }
