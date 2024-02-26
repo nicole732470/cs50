@@ -10,17 +10,17 @@ int main(void)
 {
     string text = get_string("Prompt:");
     int Grade = calculate_Grade(text);
-    if(int Grade > 16)
+    if(Grade > 16)
     {
         printf("Grade 16+\n");
     }
-    else if(int Grade < 1)
+    else if(Grade < 1)
     {
         printf("Before Grade 1\n");
     }
     else
     {
-        printf("Grade,%i\n", X);
+        printf("Grade,%i\n", Grade);
     }
 }
 
