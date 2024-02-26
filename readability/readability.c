@@ -27,8 +27,6 @@ int main(void)
 
 int calculate_Grade(string text)
 {
-    int word = 1;
-
     if (text==0)
     {
         word = 0;
@@ -36,6 +34,7 @@ int calculate_Grade(string text)
 
     else
     {
+    int word = 1;
     for(int w = 0; w < strlen(text); w++)
     {
         if (text[w]==' ')
