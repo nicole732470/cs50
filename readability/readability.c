@@ -52,9 +52,9 @@ int calculate_Grade(string text)
     }
     return int letter;
 
-    int L = letter / (word / 100)
-    int S = word / (sentence / 100)
-
+    int L = 100/(letter/word);
+    int S = 100/(word/sentence);
+    int Grade = 0.0588 * L - 0.296 * S -15.8
     index = 0.0588 * L - 0.296 * S - 15.8
 
 
