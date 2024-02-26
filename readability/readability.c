@@ -34,6 +34,18 @@ int calculate_Grade(string text)
         if text[word]=' '
         word = word + 1
     }
+    return int word;
+
+    int sentence = 0;
+    for(int w = 0; w < strlen(text); w++)
+    {
+        if text[word]='.' 
+        word = word + 1
+    }
+    return int word;
+
+
+
 }
 
 
