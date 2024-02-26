@@ -20,7 +20,7 @@ int main(void)
     }
     else
     {
-        printf("Grade,%i\n", Grade);
+        printf("Grade %i\n", Grade);
     }
 }
 
