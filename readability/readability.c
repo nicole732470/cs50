@@ -23,7 +23,7 @@ int main(void)
         printf("Grade %i\n", Grade);
     }
 }
-
+ 
 int calculate_Grade(string text)
 {
     int word = 0;
