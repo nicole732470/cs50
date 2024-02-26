@@ -29,7 +29,7 @@ int calculate_Grade(string text)
     int word = 0;
     for(int w = 0; w < strlen(text); w++)
     {
-        if text[word]=' '
+        if(text[word]==' ')
         word = word + 1
     }
     return int word;
