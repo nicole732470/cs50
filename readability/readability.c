@@ -14,7 +14,7 @@ int main(void)
     {
         printf("Grade 16+\n");
     }
-    else if(Grade < 1)
+    else if (Grade < 1)
     {
         printf("Before Grade 1\n");
     }
@@ -24,11 +24,10 @@ int main(void)
     }
 }
 
-
 int calculate_Grade(string text)
 {
     int word;
-    if (text[0] == '\0' ||text[0]==' ')
+    if (text[0] == '\0' || text[0] == ' ')
     {
         word = 0;
     }
@@ -36,30 +35,29 @@ int calculate_Grade(string text)
     else
     {
         word = 1;
-        for(int w = 0; w < strlen(text); w++)
+        for (int w = 0; w < strlen(text); w++)
         {
-            if (text[w]==' ')
-            word = word + 1;
+            if (text[w] == ' ')
+                word = word + 1;
         }
     }
 
     int sentence = 0;
-    for(int s = 0; s < strlen(text); s++)
+    for (int s = 0; s < strlen(text); s++)
     {
         if (text[s] == '.' || text[s] == '!' || text[s] == '?')
-        sentence = sentence + 1;
+            sentence = sentence + 1;
     }
 
     int letter = 0;
-    for(int l = 0; l < strlen(text); l++)
+    for (int l = 0; l < strlen(text); l++)
     {
         if (isalpha(text[l]))
-        letter = letter + 1;
+            letter = letter + 1;
     }
 
-    float L = (float) letter/ (float) word * 100;
-    float S = (float) sentence/ (float) word * 100;
-    float X = 0.0588 * L - 0.296 * S -15.8;
-    printf("L: %f, S: %f\n", L, S); // Print values of L and S
+    float L = (float) letter / (float) word * 100;
+    float S = (float) sentence / (float) word * 100;
+    float X = 0.0588 * L - 0.296 * S - 15.8;
     return (int) round(X);
 }
