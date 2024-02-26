@@ -36,14 +36,14 @@ int calculate_Grade(string text)
     int sentence = 0;
     for(int s = 0; s < strlen(text); s++)
     {
-        if (text[word] == '.' || text[word] == '!' || text[word] == '?')
+        if (text[] == '.' || text[] == '!' || text[] == '?')
         sentence = sentence + 1;
     }
 
     int letter = 0;
     for(int l = 0; l < strlen(text); l++)
     {
-        if (isalpha(tx))
+        if (isalpha(text[]))
         letter = letter + 1;
     }
 
