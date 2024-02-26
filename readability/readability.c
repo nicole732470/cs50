@@ -52,17 +52,8 @@ int calculate_Grade(string text)
     }
     return int letter;
 
-    int L = 100/(letter/word);
-    int S = 100/(word/sentence);
-    int Grade = 0.0588 * L - 0.296 * S -15.8
-    index = 0.0588 * L - 0.296 * S - 15.8
-
-
-
-
+    float L = 100/(letter/word);
+    float S = 100/(word/sentence);
+    float Grade = 0.0588 * L - 0.296 * S -15.8
+    printf ("Grade:%i\n",i = (int) round(float Grade));
 }
-
-
-
-len =strlen()
-index = 0.0588 * L - 0.296 * S - 15.8
