@@ -35,14 +35,13 @@ int calculate_Grade(string text)
 
     else
     {
-        int word = 1;
+        word = 1;
         for(int w = 0; w < strlen(text); w++)
         {
             if (text[w]==' ')
             word = word + 1;
         }
     }
-    printf("w: %i\n", word);
 
     int sentence = 0;
     for(int s = 0; s < strlen(text); s++)
@@ -50,7 +49,6 @@ int calculate_Grade(string text)
         if (text[s] == '.' || text[s] == '!' || text[s] == '?')
         sentence = sentence + 1;
     }
-    printf("s: %i\n", sentence);
 
     int letter = 0;
     for(int l = 0; l < strlen(text); l++)
@@ -58,11 +56,9 @@ int calculate_Grade(string text)
         if (isalpha(text[l]))
         letter = letter + 1;
     }
-    printf("l: %i\n", letter);
 
     float L = (float) letter/ (float) word * 100;
     float S = (float) sentence/ (float) word * 100;
     float X = 0.0588 * L - 0.296 * S -15.8;
-    printf("L: %f, S: %f\n", L, S); // Print values of L and S
     return (int) round(X);
 }
