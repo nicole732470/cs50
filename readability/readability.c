@@ -10,4 +10,5 @@ int main(void)
     printf("Grade,x\n", x=)
 
 }
-len=strlen()
+len =strlen()
+index = 0.0588 * L - 0.296 * S - 15.8
