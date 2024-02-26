@@ -7,6 +7,7 @@
 int main(void)
 {
     string text = get_string("Prompt:")
+    printf("Grade,x\n", x=)
 
 }
 len=strlen()
