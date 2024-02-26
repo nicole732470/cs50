@@ -27,7 +27,7 @@ int main(void)
 
 int calculate_Grade(string text)
 {
-    if (text==0)
+    if (text[0] == '\0')
     {
         word = 0;
     }
