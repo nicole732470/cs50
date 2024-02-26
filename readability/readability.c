@@ -44,7 +44,12 @@ int calculate_Grade(string text)
     }
     return int sentence;
 
-    
+    int letter = 0;
+    for(int l = 0; l < strlen(text); l++)
+    {
+        if letter
+    }
+
 
 
 
