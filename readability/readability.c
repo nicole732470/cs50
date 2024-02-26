@@ -30,6 +30,9 @@ int calculate_Grade(string text)
 {
     int L = strlen(text);
     return int L
+
+    int w = 0;
+    for()
 }
 len =strlen()
 index = 0.0588 * L - 0.296 * S - 15.8
