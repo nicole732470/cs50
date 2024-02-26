@@ -52,7 +52,7 @@ int calculate_Grade(string text)
     }
     return int letter;
 
-    int grade = letter / 100
+    int grade = (letter / 100 ) * 0.0588 - 
 
     index = 0.0588 * L - 0.296 * S - 15.8
 
