@@ -36,7 +36,7 @@ int calculate_Grade(string text)
     int sentence = 0;
     for(int s = 0; s < strlen(text); s++)
     {
-        if (text[s] == '.' || text[s] == '!' || text[s] == '?')
+        if (text[s] == '.' || text[s] == '!' || text[s] == '?'|| text[s] == '"')
         sentence = sentence + 1;
     }
 
