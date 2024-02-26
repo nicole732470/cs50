@@ -28,14 +28,11 @@ int main(void)
 
 int calculate_Grade(string text)
 {
-    int L = strlen(text);
-    return int L
-
-    int w = 0;
-    for(int W=0; W<int L; W++)
+    int word = 0;
+    for(int word = 0; word < strlen(text); word++)
     {
-        if text[]=' '
-        
+        if text[word]=' '
+        int word = int word + 1
     }
 }
 len =strlen()
