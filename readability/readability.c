@@ -48,7 +48,7 @@ int calculate_Grade(string text)
     }
 
     float L = (float) letter/ (float) word * 100;
-    float S = (float) word/ (float) sentence * 100;
+    float S = (float) sentence/ (float) word * 100;
     printf("L: %f, S: %f\n", L, S); // Print values of L and S
     float X = 0.0588 * L - 0.296 * S -15.8;
     return (int) round(X);
