@@ -7,7 +7,7 @@
 int main(void)
 {
     string text = get_string("Prompt:")
-
+    int Grade X
 
 
 
