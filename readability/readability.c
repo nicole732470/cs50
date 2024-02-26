@@ -30,7 +30,7 @@ int calculate_Grade(string text)
     for(int w = 0; w < strlen(text); w++)
     {
         if(text[word]==' ')
-        word = word + 1
+        word = word + 1;
     }
     return int word;
 
@@ -38,7 +38,7 @@ int calculate_Grade(string text)
     for(int s = 0; s < strlen(text); s++)
     {
         if text[word]='.'||'!'||'?'
-        sentence = sentence + 1
+        sentence = sentence + 1;
     }
     return int sentence;
 
@@ -46,7 +46,7 @@ int calculate_Grade(string text)
     for(int l = 0; l < strlen(text); l++)
     {
         if isalpha(letter)
-        letter = letter + 1
+        letter = letter + 1;
     }
     return int letter;
 
