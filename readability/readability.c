@@ -9,7 +9,7 @@ int main(void)
 
 {
     string text = get_string("Prompt:");
-    int Grade[]= calculate_Grade(string text);
+    int Grade = calculate_Grade(string text);
     if(int Grade > 16)
     {
         printf("Grade 16+\n");
@@ -20,11 +20,9 @@ int main(void)
     }
     else
     {
-        printf("Grade,X\n", X=);
+        printf("Grade,%i\n", X);
     }
-
 }
-
 
 int calculate_Grade(string text)
 {
@@ -54,6 +52,6 @@ int calculate_Grade(string text)
 
     float L = 100/(letter/word);
     float S = 100/(word/sentence);
-    float Grade = 0.0588 * L - 0.296 * S -15.8
-    printf ("Grade:%i\n",i = (int) round(float Grade));
+    float X = 0.0588 * L - 0.296 * S -15.8
+    printf ("Grade:%i\n",i = (int) round(float X));
 }
