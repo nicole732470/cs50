@@ -24,7 +24,7 @@ int main(void)
     }
 }
 
-int calculate_Grade(text)
+int calculate_Grade(string text)
 {
     int word = 0;
     for(int w = 0; w < strlen(text); w++)
