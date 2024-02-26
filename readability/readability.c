@@ -8,7 +8,7 @@ int calculate_Grade(string text);
 int main(void)
 
 {
-    string text = get_string("Prompt:");
+    string text = get_string("Text:");
     int Grade = calculate_Grade(text);
     if(Grade > 16)
     {
@@ -23,7 +23,7 @@ int main(void)
         printf("Grade %i\n", Grade);
     }
 }
- 
+
 int calculate_Grade(string text)
 {
     int word = 0;
