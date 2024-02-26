@@ -47,8 +47,8 @@ int calculate_Grade(string text)
         letter = letter + 1;
     }
 
-    float L = 100/(float letter/ float word);
-    float S = 100/(float word/ float sentence);
+    float L = 100/((float) letter/ (float) word);
+    float S = 100/((float) word/ (float) sentence);
     float X = 0.0588 * L - 0.296 * S -15.8;
     return (int) round(X);
 }
