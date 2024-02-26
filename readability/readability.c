@@ -4,11 +4,12 @@
 #include <math.h>
 #include <ctype.h>
 
-int Grade[] = calculate_Grade(string text);
+int Grade[] ={1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16};
+int calculate_Grade(string text);
 int main(void)
 
 {
-    string text = get_string("Prompt:")
+    string text = get_string("Prompt:");
     int Grade
     if(int Grade > 16)
     {
