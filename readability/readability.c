@@ -50,6 +50,9 @@ int calculate_Grade(string text)
         if isalpha(letter)
         letter = letter + 1
     }
+    return int letter;
+
+    index = 0.0588 * L - 0.296 * S - 15.8
 
 
 
