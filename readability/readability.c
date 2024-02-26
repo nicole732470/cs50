@@ -27,7 +27,7 @@ int main(void)
 
 int calculate_Grade(string text)
 {
-    int(round)
+    int(round(L))
 }
 len =strlen()
 index = 0.0588 * L - 0.296 * S - 15.8
