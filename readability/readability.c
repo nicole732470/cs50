@@ -29,21 +29,21 @@ int calculate_Grade(string text)
     int word = 0;
     for(int w = 0; w < strlen(text); w++)
     {
-        if (text[]==' ')
+        if (text[w]==' ')
         word = word + 1;
     }
 
     int sentence = 0;
     for(int s = 0; s < strlen(text); s++)
     {
-        if (text[] == '.' || text[] == '!' || text[] == '?')
+        if (text[s] == '.' || text[s] == '!' || text[s] == '?')
         sentence = sentence + 1;
     }
 
     int letter = 0;
     for(int l = 0; l < strlen(text); l++)
     {
-        if (isalpha(text[]))
+        if (isalpha(text[l]))
         letter = letter + 1;
     }
 
