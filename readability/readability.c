@@ -32,7 +32,6 @@ int calculate_Grade(string text)
         if (text[word]==' ')
         word = word + 1;
     }
-    return word;
 
     int sentence = 0;
     for(int s = 0; s < strlen(text); s++)
@@ -40,7 +39,6 @@ int calculate_Grade(string text)
         if (text[word] == '.' || text[word] == '!' || text[word] == '?')
         sentence = sentence + 1;
     }
-    return sentence;
 
     int letter = 0;
     for(int l = 0; l < strlen(text); l++)
@@ -48,7 +46,6 @@ int calculate_Grade(string text)
         if (isalpha(letter))
         letter = letter + 1;
     }
-    return letter;
 
     float L = 100/(letter/word);
     float S = 100/(word/sentence);
