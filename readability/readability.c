@@ -35,5 +35,8 @@ int calculate_Grade(string text)
         word = word + 1
     }
 }
+
+
+
 len =strlen()
 index = 0.0588 * L - 0.296 * S - 15.8
