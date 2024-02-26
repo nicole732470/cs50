@@ -27,18 +27,20 @@ int main(void)
 
 int calculate_Grade(string text)
 {
-    if (text[0] == '\0' ||text[0]=' ')
+    int word;
+    if (text[0] == '\0' ||text[0]==' ')
     {
         word = 0;
     }
 
-    else int word = 1;
+    else
     {
-    for(int w = 0; w < strlen(text); w++)
-    {
-        if (text[w]==' ')
-        word = word + 1;
-    }
+        int word = 1;
+        for(int w = 0; w < strlen(text); w++)
+        {
+            if (text[w]==' ')
+            word = word + 1;
+        }
     }
     printf("w: %i\n", word);
 
