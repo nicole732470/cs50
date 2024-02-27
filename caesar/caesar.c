@@ -6,7 +6,6 @@
 
 int main(int argc, string argv[])
 {
-
     if (argc != 2)
     {
         printf ("Usage: ./caesar key\n");
@@ -23,5 +22,11 @@ int main(int argc, string argv[])
         }
     }
     return 0;
+
+    string p = get_string("plaintext: \n");
+    string c = get_string("ciphertext: \n");
+
+
 }
+
 
