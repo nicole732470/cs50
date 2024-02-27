@@ -9,13 +9,13 @@ int main(int argc, string argv[])
 
     if (argc != 2)
     {
-        printf("Usage: ./caesar key\n");
+        printf ("Usage: ./caesar key\n");
         return 1;
     }
 
-    for(int i=0; i < strlen(argv[i]),i++)
+    for (int i = 0; i < strlen(argv[i]),i++)
     {
-        if(isdigit(argv[i]))
+        if (isdigit(argv[i]))
         {
             return 0;
         }
