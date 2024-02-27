@@ -4,7 +4,7 @@
 #include<stdlib.h>
 #include<string.h>
 
-int main(int argc, string argv[k])
+int main(int argc, string argv[])
 {
 
     if (argc != 2)
@@ -13,7 +13,7 @@ int main(int argc, string argv[k])
         return 1;
     }
 
-    
+
 
 
 }
