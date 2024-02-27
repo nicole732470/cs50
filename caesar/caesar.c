@@ -13,7 +13,7 @@ int main(int argc, string argv[])
         return 1;
     }
 
-    for (int i = 0; i < strlen(argv[i]),i++)
+    for (int i = 0; i < strlen(argv[]),i++)
     {
         if (isdigit(argv[i]))
         {
