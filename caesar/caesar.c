@@ -5,11 +5,16 @@
 
 int main(int argc, string argv[])
 {
-    
-    if (argc > 1 || argc = 0 || argc ==' '|| isalnum(argv[0]))
+
+    if (argc > 1 || argc = 0)
     {
-        printf("Usage: ./caesar key\n");
-        return 1
+        do
+        {
+            printf("Usage: ./caesar key\n");
+            return 1;
+        }
+        while (argc == 1);
+
     }
 
 }
