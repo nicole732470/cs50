@@ -4,7 +4,7 @@
 #include<stdlib.h>
 #include<string.h>
 
-int main(int argc, string argv[])
+int main(int argc, string argv[k])
 {
 
     if (argc != 2)
@@ -12,7 +12,7 @@ int main(int argc, string argv[])
         printf("Usage: ./caesar key\n");
         return 1;
     }
-    
+
 
 }
 
