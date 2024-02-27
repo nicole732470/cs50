@@ -13,7 +13,7 @@ int main(int argc, string argv[])
     }
 
     string k = argv[1];
-    for (int i = 0; i < strlen(k),i++)
+    for (int i = 0; i < strlen(k); i++)
     {
         if (!isdigit(k[i]))
         {
@@ -21,10 +21,8 @@ int main(int argc, string argv[])
             return 1;
         }
     }
-    return 0;
 
-    string p = get_string("plaintext: \n");
-    string c = get_string("ciphertext: \n");
+    string p = get_string("plaintext: ");
 
 
 }
