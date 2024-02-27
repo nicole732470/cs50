@@ -16,6 +16,14 @@ int main(int argc, string argv[])
     for(int i=0; i < strlen(argv[i]),i++)
     {
         if(isdigit(argv[i]))
+        {
+            return 0;
+        }
+        else
+        {
+            printf("Usage: ./caesar key\n");
+            return 1;
+        }
 
     }
 
