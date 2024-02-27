@@ -17,8 +17,7 @@ int main(int argc, string argv[])
         return 0;
     }
 
-    for(int i=0, i<strlen(argv[1]),i++)
-    
+
 
 
 }
