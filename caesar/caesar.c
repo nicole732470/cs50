@@ -13,7 +13,7 @@ int main(int argc, string argv[])
             printf("Usage: ./caesar key\n");
             return 1;
         }
-        while (argc == 2 && isalnum(argv[1]));
+        while (argc == 2 && isdigit(argv[1]));
         return 0;
     }
 
