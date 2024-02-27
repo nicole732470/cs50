@@ -5,5 +5,6 @@
 
 int main(int argc, string argv[])
 {
-    if 
+    if (argc > 1 || argc = 0 || argc ==' ')
+    printf("")
 }
