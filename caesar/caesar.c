@@ -5,10 +5,10 @@
 
 int main(int argc, string argv[])
 {
-    if (argc > 1 || argc = 0 || argc ==' ')
+    if (argc > 1 || argc = 0 || argc ==' '|| isalnum(argv[]))
     {
         printf("Usage: ./caesar key\n");
         return 1
     }
-    
+
 }
