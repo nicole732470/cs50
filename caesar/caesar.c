@@ -6,5 +6,9 @@
 int main(int argc, string argv[])
 {
     if (argc > 1 || argc = 0 || argc ==' ')
-    printf("")
+    {
+        printf("Usage: ./caesar key\n");
+        return 1
+    }
+    
 }
