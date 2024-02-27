@@ -6,7 +6,7 @@
 int main(int argc, string argv[])
 {
 
-    if (argc > 1 || argc == 0)
+    if (argc != 1)
     {
         do
         {
