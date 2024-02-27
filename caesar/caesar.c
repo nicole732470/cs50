@@ -14,6 +14,7 @@ int main(int argc, string argv[])
             return 1;
         }
         while (argc == 2);
+        return 0;
 
     }
 
