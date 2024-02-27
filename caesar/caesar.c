@@ -15,7 +15,7 @@ int main(int argc, string argv[])
 
     for (int i = 0; i < strlen(argv[1]),i++)
     {
-        if (isdigit(argv[argv[i]]))
+        if (isdigit(argv[i]))
         {
             return 0;
         }
