@@ -13,13 +13,16 @@ int main(int argc, string argv[])
         return 1;
     }
 
-    string k = argv[1];
-    for (int i = 0; i < strlen(k); i++)
+    else
     {
-        if (!isdigit(k[i]))
+        atoi()string k = argv[1];
+        for (int i = 0; i < strlen(k); i++)
         {
-            printf("Usage: ./caesar key\n");
-            return 1;
+            if (!isdigit(k[i]))
+            {
+                printf("Usage: ./caesar key\n");
+                return 1;
+        }
         }
     }
 
