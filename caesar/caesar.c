@@ -27,6 +27,7 @@ int main(int argc, string argv[])
     }
 
     string p = get_string("plaintext: ");
+    printf("ciphertext: ");
     char cipher[strlen(p)+1];
     for (int i = 0; i < strlen(p); i++)
     {
@@ -42,7 +43,7 @@ int main(int argc, string argv[])
         {
             cipher[i] = p[i];
         }
-        printf("ciphertext: %c", cipher[i]);
+        printf("%c", cipher[i]);
     }
     cipher[strlen(p)] = '\0';
     printf("\n");
