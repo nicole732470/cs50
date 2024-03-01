@@ -42,7 +42,8 @@ int main(int argc, string argv[])
 
 string decrypt(string p)
 {
-
+ato
+atoi(k)
 
 }
 
