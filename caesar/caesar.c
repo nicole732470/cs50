@@ -26,11 +26,17 @@ int main(int argc, string argv[])
     for (int n= 0; n < strlen (p); n++)
     {
         if(!isalpha(p[n]))
-        printf("ciphertext: p\n");
+        {
+            printf("ciphertext: p\n");
+            return 0;
+        }
+        else
+        printf("ciphertext: %s\n", string c);
+        return 0;
     }
 
 
-    printf("ciphertext: %s\n", string c);
+
 
 
 
