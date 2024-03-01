@@ -33,7 +33,7 @@ int main(int argc, string argv[])
 
 char rotate(string p, int k)
 {
-
+    
 
     atoi(p)+ atoi(k)
 
