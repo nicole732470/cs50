@@ -36,7 +36,7 @@ char rotate(string p, int k)
     for (int i = 0; i < strlen(k); i++)
     {
         char  = k[i]
-        
+        int value = c - 'a';
 
     }
 
