@@ -6,6 +6,7 @@
 
 int main(int argc, string argv[])
 {
+    int key;
     if (argc != 2)
     {
         printf ("Usage: ./caesar key\n");
@@ -23,7 +24,7 @@ int main(int argc, string argv[])
                 return 1;
             }
         }
-        int key = atoi(k);
+        key = atoi(k);
     }
 
     string p = get_string("plaintext: ");
