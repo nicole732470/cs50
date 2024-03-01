@@ -31,8 +31,18 @@ int main(int argc, string argv[])
     char cipher[strlen(p)+1];
     for (int i = 0; i < strlen(p); i++)
     {
-        if ()
-        cipher[i] = p[i]-'a' + key;
+        if (islower(p[i]))
+        {
+            cipher[i] = p[i]-'a' + key;
+        }
+        else if (isupper(p[i]))
+        {
+            cipher[i] = p[i]-'A' + key;
+        }
+        else
+        {
+            cipher[i] = p[i];
+        }
         printf("ciphertext: %c", cipher[i]);
     }
     printf("\n");
