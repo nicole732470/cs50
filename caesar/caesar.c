@@ -28,13 +28,12 @@ int main(int argc, string argv[])
     }
 
     string p = get_string("plaintext: ");
-    string cipher;
     char cipher[strlen(p)];
     for (int i = 0; i < strlen(p); i++)
     {
         cipher[i] = p[i]-'a' + key;
         printf("ciphertext: %c", cipher[i]);
-        printf("\n");
     }
+    printf("\n");
     return 0;
 }
