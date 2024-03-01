@@ -32,6 +32,6 @@ int main(int argc, string argv[])
     for (int i = 0; i < strlen(p); i++)
     {
         cipher[i] = p[i]-'a' + key;
-        printf("ciphertext: %c\n", cipher[i]);
+        printf("ciphertext: %c", cipher[i]);
     }
 }
