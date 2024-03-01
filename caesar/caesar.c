@@ -29,6 +29,7 @@ int main(int argc, string argv[])
 
     string p = get_string("plaintext: ");
     string cipher;
+    char ciper[]=
     for (int i = 0; i < strlen(p); i++)
     {
         cipher[i] = p[i]-'a' + key;
