@@ -32,11 +32,11 @@ int main(int argc, string argv[])
     {
         if (islower(p[i]))
         {
-            cipher[i] = p[i]-'a' + key;
+            cipher[i] = (p[i]-'a' + key) % 26 + 'a';
         }
         else if (isupper(p[i]))
         {
-            cipher[i] = p[i]-'A' + key;
+            cipher[i] = (p[i]-'A' + key) % 26 + 'A';
         }
         else
         {
