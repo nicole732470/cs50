@@ -23,6 +23,7 @@ int main(int argc, string argv[])
     }
 
     string p = get_string("plaintext: ");
+    pr
 
 
 }
