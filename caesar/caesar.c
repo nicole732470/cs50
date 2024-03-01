@@ -4,7 +4,7 @@
 #include<stdlib.h>
 #include<string.h>
 
-string decrypt(char p, int k);
+char rotate(char p, int k);
 int main(int argc, string argv[])
 {
     if (argc != 2)
@@ -24,28 +24,14 @@ int main(int argc, string argv[])
     }
 
     string p = get_string("plaintext: ");
-    string c = string decrypt(p);
-     printf("ciphertext: %s\n", c);
-            return 0;
-        }
-
-    for (int n= 0; n < strlen (p); n++)
-    {
-        if(!isalpha(p[n]))
-        {
-            printf("ciphertext: p\n");
-            return 0;
-        }
-        else
-        {
-            string c = string decrypt(p);
-            printf("ciphertext: %s\n", c);
-            return 0;
-        }
-    }
+    string c = char rotate(p, k);
+    printf("ciphertext: %s\n", c);
+    return 0;
 }
 
-string decrypt(string p)
+
+
+char rotate(string p, int k)
 {
 
 
