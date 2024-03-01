@@ -28,7 +28,7 @@ int main(int argc, string argv[])
     }
 
     string p = get_string("plaintext: ");
-    char c = char rotate(p, k);
+    char c = char rotate(p, key);
     printf("ciphertext: %c\n", c);
     return 0;
 }
