@@ -35,7 +35,8 @@ char rotate(string p, int k)
 {
     for (int i = 0; i < strlen(k); i++)
     {
-        char = string[i]
+        char k = string k[i]
+        int k =(int)k
     }
 
     atoi(p)+ atoi(k)
