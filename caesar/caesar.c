@@ -4,7 +4,7 @@
 #include<stdlib.h>
 #include<string.h>
 
-string decrypt(string p);
+string decrypt(char p, int k);
 int main(int argc, string argv[])
 {
     if (argc != 2)
@@ -24,6 +24,11 @@ int main(int argc, string argv[])
     }
 
     string p = get_string("plaintext: ");
+    string c = string decrypt(p);
+     printf("ciphertext: %s\n", c);
+            return 0;
+        }
+
     for (int n= 0; n < strlen (p); n++)
     {
         if(!isalpha(p[n]))
@@ -42,7 +47,7 @@ int main(int argc, string argv[])
 
 string decrypt(string p)
 {
-    
+
 
     atoi(p)+ atoi(k)
 
