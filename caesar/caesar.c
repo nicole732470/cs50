@@ -24,7 +24,6 @@ int main(int argc, string argv[])
     }
 
     string p = get_string("plaintext: ");
-    string c = string decrypt(p);
     for (int n= 0; n < strlen (p); n++)
     {
         if(!isalpha(p[n]))
@@ -34,6 +33,7 @@ int main(int argc, string argv[])
         }
         else
         {
+            string c = string decrypt(p);
             printf("ciphertext: %s\n", string c);
             return 0;
         }
