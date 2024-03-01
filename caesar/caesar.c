@@ -33,9 +33,10 @@ int main(int argc, string argv[])
             return 0;
         }
         else
-        printf("ciphertext: %s\n", string c);
-
-        return 0;
+        {
+            printf("ciphertext: %s\n", string c);
+            return 0;
+        }
     }
 
 string decrypt(string p)
