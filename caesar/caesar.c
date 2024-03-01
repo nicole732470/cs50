@@ -38,12 +38,13 @@ int main(int argc, string argv[])
             return 0;
         }
     }
+}
 
 string decrypt(string p)
-
-
+{
 
 
 }
+
 
 
