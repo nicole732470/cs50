@@ -24,7 +24,7 @@ int main(int argc, string argv[])
                 return 1;
             }
         }
-        int k = atoi(k);
+        int key = atoi(k);
     }
 
     string p = get_string("plaintext: ");
