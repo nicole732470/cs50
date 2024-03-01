@@ -23,7 +23,9 @@ int main(int argc, string argv[])
     }
 
     string p = get_string("plaintext: ");
-    printf("ciphertext: %s\n", string c)
+    
+    printf("ciphertext: %s\n", string c);
+
 
 
 }
