@@ -23,6 +23,7 @@ int main(int argc, string argv[])
     }
 
     string p = get_string("plaintext: ");
+    string c = 
     for (int n= 0; n < strlen (p); n++)
     {
         if(!isalpha(p[n]))
