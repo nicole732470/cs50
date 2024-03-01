@@ -30,8 +30,7 @@ int main(int argc, string argv[])
     string p = get_string("plaintext: ");
     for (int i = 0; i < strlen(p); i++)
     {
-        p[i]-'a' + key
-        char c = char rotate(p, key);
+        c = p[i]-'a' + key
         printf("ciphertext: %c\n", cipher[i]);
         return 0;
     }
