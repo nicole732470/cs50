@@ -15,14 +15,18 @@ int main(int argc, string argv[])
 
     else
     {
-        atoi()string k = argv[1];
+        string k = argv[1];
         for (int i = 0; i < strlen(k); i++)
         {
             if (!isdigit(k[i]))
             {
                 printf("Usage: ./caesar key\n");
                 return 1;
-        }
+            }
+            else
+            {
+                return atoi(k);
+            }
         }
     }
 
