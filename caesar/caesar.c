@@ -23,7 +23,7 @@ int main(int argc, string argv[])
     }
 
     string p = get_string("plaintext: ");
-    string c = 
+    string c = decrypt(string p);
     for (int n= 0; n < strlen (p); n++)
     {
         if(!isalpha(p[n]))
