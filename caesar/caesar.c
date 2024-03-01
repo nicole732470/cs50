@@ -4,7 +4,7 @@
 #include<stdlib.h>
 #include<string.h>
 
-char rotate(char p, int k);
+char rotate(char p, int key);
 int main(int argc, string argv[])
 {
     if (argc != 2)
