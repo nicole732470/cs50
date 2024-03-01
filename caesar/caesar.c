@@ -44,6 +44,7 @@ int main(int argc, string argv[])
         }
         printf("ciphertext: %c", cipher[i]);
     }
+    cipher[strlen(p)] = '\0';
     printf("\n");
     return 0;
 }
