@@ -4,6 +4,7 @@
 #include<stdlib.h>
 #include<string.h>
 
+string decrypt(string p);
 int main(int argc, string argv[])
 {
     if (argc != 2)
@@ -23,7 +24,7 @@ int main(int argc, string argv[])
     }
 
     string p = get_string("plaintext: ");
-    string c = decrypt(string p);
+    string c = string decrypt(string p);
     for (int n= 0; n < strlen (p); n++)
     {
         if(!isalpha(p[n]))
@@ -36,7 +37,7 @@ int main(int argc, string argv[])
         return 0;
     }
 
-
+string decrypt(string p)
 
 
 
