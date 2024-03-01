@@ -32,6 +32,5 @@ int main(int argc, string argv[])
     {
         string cipher[i] = p[i]-'a' + key;
         printf("ciphertext: %c\n", cipher[i]);
-        return 0;
     }
 }
