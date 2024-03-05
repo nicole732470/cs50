@@ -1,6 +1,6 @@
 sort1 uses: TODO
 
-How do you know?: TODO 0.101s for random5000.txt, 
+How do you know?: 0.101s for random5000.txt, 0.114s for reversed5000.txt, 0.043s for sorted5000/txt
 
 sort2 uses: TODO
 
