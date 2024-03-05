@@ -69,8 +69,8 @@ bool vote(string name)
     for (int i = 0; i < candidate_count; i++)
     {
         if (strcasemp(candidate[i].name, name) == 0)
+        return true;
     }
-    return true;
     return false;
 }
 
