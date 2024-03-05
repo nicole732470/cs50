@@ -2,10 +2,10 @@ sort1 uses: TODO
 
 How do you know?: 0.101s for random5000.txt, 0.114s for reversed5000.txt, 0.043s for sorted5000/txt.
 
-sort2 uses: TODO
+sort2 uses: Merge Sort
 
 How do you know?: 0.031s for random5000.txt, 0.037s for reversed5000.txt, 0.038s for sorted5000/txt.
 
 sort3 uses: TODO
 
-How do you know?: 0.1s for random5000.txt, 0.037s for reversed5000.txt, 0.038s for sorted5000/txt.
+How do you know?: 0.1s for random5000.txt, 0.104s for reversed5000.txt, 0.053s for sorted5000/txt.
