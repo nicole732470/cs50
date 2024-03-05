@@ -70,6 +70,7 @@ bool vote(string name)
     {
         if (strcasemp(candidate[i].name, name) == 0)
     }
+    return true;
     return false;
 }
 
