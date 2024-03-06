@@ -86,9 +86,9 @@ void print_winner(void)
     {
         if candidates[i].votes > winner_vote
         {
-            winner_vote = candidates[i];
+            winner_vote = candidates[i].votes;
         }
     }
-
+    
     return;
 }
