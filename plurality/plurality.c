@@ -79,7 +79,7 @@ void print_winner(void)
     // TODO
     for (int i = 0; i < candidate_count; i++)
     {
-        if (strcasecmp(candidate[i].name, name) == 0)
+        if (strcasecmp(candidate[i].name, name[i]) == 0)
         candidates[i].votes++
     }
     return;
