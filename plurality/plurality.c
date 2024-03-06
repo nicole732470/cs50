@@ -88,10 +88,6 @@ void print_winner(void)
         {
             winner_vote = candidates[i].votes;
         }
-        else if candidates[i].votes == winner_vote
-        {
-            
-        }
     }
 
     return;
