@@ -72,10 +72,6 @@ bool vote(string name)
             candidates[i].vote ++;
             return true;
         }
-        else
-        {
-            return false;
-        }
     }
 }
 
