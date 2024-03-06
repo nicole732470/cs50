@@ -89,6 +89,10 @@ void print_winner(void)
             winner_vote = candidates[i].votes;
         }
     }
-    
+
+    for (int i = 0; i< candicate_count; i++)
+    {
+        
+    }
     return;
 }
