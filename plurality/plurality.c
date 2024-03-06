@@ -70,8 +70,8 @@ bool vote(string name)
         if (strcasecmp(candidate[i].name, name) == 0)
         {
             candidates[i].vote ++;
+            return true;
         }
-        return true;
         else
         {
             return false;
