@@ -72,8 +72,11 @@ bool vote(string name)
             candidates[i].vote ++;
         }
         return true;
+        else
+        {
+            return false;
+        }
     }
-    return false;
 }
 
 // Print the winner (or winners) of the election
