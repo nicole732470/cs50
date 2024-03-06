@@ -84,11 +84,11 @@ void print_winner(void)
     int winner_vote = 0;
     for (int i = 0; i < candidate_count; i++)
     {
-        if candidates[i].votes > winner_vote
+        if candidates[i].votes >= winner_vote
         {
             winner_vote = candidates[i].votes;
         }
     }
-
+    
     return;
 }
