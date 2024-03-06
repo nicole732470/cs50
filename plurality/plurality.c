@@ -71,6 +71,7 @@ bool vote(string name)
         if (strcasecmp(candidates[i].name, name) == 0)
         {
             candidates[i].votes ++;
+            printf("candidates[i].votes:i%",candidates[i].votes);
             return true;
         }
     }
@@ -81,6 +82,6 @@ bool vote(string name)
 void print_winner(void)
 {
     // TODO
-   
+
     return;
 }
