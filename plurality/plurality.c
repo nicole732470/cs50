@@ -88,7 +88,8 @@ void print_winner(void)
         {
             winner_vote = candidates[i].votes;
         }
+        
     }
-    
+
     return;
 }
