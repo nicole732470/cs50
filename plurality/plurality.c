@@ -81,10 +81,6 @@ bool vote(string name)
 void print_winner(void)
 {
     // TODO
-    for (int i = 0; i < candidate_count; i++)
-    {
-        if (strcasecmp(candidates[i].name, name) == 0)
-        candidates[i].votes++
-    }
+   
     return;
 }
