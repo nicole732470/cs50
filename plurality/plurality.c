@@ -70,11 +70,11 @@ bool vote(string name)
     {
         if (strcasecmp(candidates[i].name, name) == 0)
         {
-            candidates[i].votes ++;
+            candidates[i].votes++;
             return true;
         }
     }
-    return 1;
+    return false;
 }
 
 // Print the winner (or winners) of the election
@@ -90,11 +90,11 @@ void print_winner(void)
         }
     }
 
-    for (int i = 0; i< candidate_count; i++)
+    for (int i = 0; i < candidate_count; i++)
     {
         if (candidates[i].votes == winner_vote)
         {
-            printf("%s\n",candidates[i].name);
+            printf("%s\n", candidates[i].name);
         }
     }
 }
