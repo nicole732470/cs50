@@ -71,7 +71,7 @@ bool vote(string name)
         if (strcasecmp(candidates[i].name, name) == 0)
         {
             candidates[i].votes ++;
-            printf("candidates[i].votes:i%",candidates[i].votes);
+            printf("candidates[i].votes:%i",candidates[i].votes);
             return true;
         }
     }
