@@ -74,7 +74,7 @@ bool vote(string name)
             return true;
         }
     }
-    return false;
+    return 1;
 }
 
 // Print the winner (or winners) of the election
@@ -97,5 +97,5 @@ void print_winner(void)
             printf("%s\n",candidates[i].name);
         }
     }
-    return;
+    return 0;
 }
