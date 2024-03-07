@@ -144,7 +144,7 @@ void tabulate(void)
     {
         if ()
         {
-            int preferences [i][]
+            int preferences [i][i+1] = 
         }
 
     }
