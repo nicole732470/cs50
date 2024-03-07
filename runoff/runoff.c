@@ -142,9 +142,9 @@ void tabulate(void)
     // TODO
     for (int i = 0; i < voter_count; i++)
     {
-        if ()
+        if (!candidates[i].eliminated)
         {
-            int preferences [i][i+1] = 
+            int preferences [i][i+1] =
         }
 
     }
