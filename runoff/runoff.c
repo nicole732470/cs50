@@ -126,7 +126,7 @@ int main(int argc, string argv[])
 bool vote(int voter, int rank, string name)
 {
     // TODO
-    if(strcasecmp(candidates[i].name, name) == 0)
+    if(strcasecmp(candidate[i].name, name) == 0)
     {
         return true;
     }
@@ -140,11 +140,12 @@ bool vote(int voter, int rank, string name)
 void tabulate(void)
 {
     // TODO
-    for (int i = 0; i < voter_count; i++)
+    for (int i = 0; i < )
+    for (int j = 0; i < candidate_count; i++)
     {
-        if (!candidates[i].eliminated)
+        if (!candidate[i].eliminated)
         {
-            int preferences [i][i+1] =
+            candidate[i].vote
         }
 
     }
