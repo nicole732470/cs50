@@ -126,15 +126,15 @@ int main(int argc, string argv[])
 bool vote(int voter, int rank, string name)
 {
     // TODO
-    if(strcasecmp(candidate[i].name, name) == 0)
+    for (int i = 0; i < candidate_count; i++)
     {
-        preferences[voter][rank] = i
-        return true;
+        if(strcasecmp(candidate[i].name, name) == 0)
+        {
+            preferences[voter][rank] = i;
+            return true;
+        }
     }
-    else
-    {
-        return false;
-    }
+    return false;
 }
 
 // Tabulate votes for non-eliminated candidates
