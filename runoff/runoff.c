@@ -128,6 +128,7 @@ bool vote(int voter, int rank, string name)
     // TODO
     if(strcasecmp(candidate[i].name, name) == 0)
     {
+        preferences[voter][rank] = i
         return true;
     }
     else
