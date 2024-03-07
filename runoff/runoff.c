@@ -127,7 +127,7 @@ int main(int argc, string argv[])
 bool vote(int voter, int rank, string name)
 {
     // TODO
-    
+    if(strcasecmp(candidates[i].name, name) == 0)
     return false;
 }
 
