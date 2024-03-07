@@ -144,7 +144,7 @@ void tabulate(void)
     {
         if ()
         {
-            int preferences [i][i+1] = 
+            int preferences [i][i+1] = candidates[i].name
         }
 
     }
