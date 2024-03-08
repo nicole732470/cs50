@@ -145,7 +145,7 @@ void tabulate(void)
     {
         for (int j = 0; j < candidate_count; j++)
         {
-            if (preferences[i][0] = atoi (candidate[j].name))
+            if (preferences[i][0] = )
             {
                 if (!candidate[j].eliminated)
                 {
