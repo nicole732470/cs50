@@ -147,8 +147,14 @@ void tabulate(void)
         {
             if (!candidate[i].eliminated)
             {
-                if (preferences[i][0] = )
-                candidate[i].votes++;
+                if (preferences[i][0] = j)
+                {
+                    candidate[i].votes++;
+                }
+            }
+            else
+            {
+                
             }
         }
     }
