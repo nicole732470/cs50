@@ -147,7 +147,7 @@ void tabulate(void)
         {
             do
             {
-                (int j = 0; j < candidate_count; j++)
+                int j = 0; j < candidate_count; j++
             }
             while (!candidate[j].eliminated)
 
