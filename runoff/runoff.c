@@ -158,9 +158,6 @@ void tabulate(void)
                             preferences[i][k+1]
                         }
                     }
-                }
-    {
-
 }
 
 // Print the winner of the election, if there is one
