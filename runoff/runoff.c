@@ -146,13 +146,10 @@ void tabulate(void)
         for (int j = 0; j < candidate_count; j++)
         {
             if (!candidate[i].eliminated)
-    
+            {
+                candidate[i].votes++;
+            }
         }
-    }
-
-    if (!candidate[i].eliminated)
-    {
-        candidate[i].votes++;
     }
 }
 
