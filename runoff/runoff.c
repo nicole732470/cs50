@@ -145,7 +145,11 @@ void tabulate(void)
     {
         for (int k = 0; j < MAX_CANDIDATES; k++)
         {
-            for (int j = 0; j < candidate_count; j++)
+            do
+            {
+                (int j = 0; j < candidate_count; j++)
+            }
+            while (!candidate[j].eliminated)
             {
                 if (preferences[i][k] == j)
                 {
