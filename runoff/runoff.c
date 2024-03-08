@@ -143,9 +143,9 @@ void tabulate(void)
     // TODO
     for (int i = 0; i < voter_count; i++)
     {
-        for (int j = 0; j < candidate_count; j++)
+        for (int k = 0; j < MAX_CANDIDATES; k++)
         {
-            for (int k = 0; k < MAX_CANDIDATES; k++)
+            for (int j = 0; j < candidate_count; j++)
             {
                 if (preferences[i][k] == j)
                 {
