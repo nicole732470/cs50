@@ -155,7 +155,7 @@ void tabulate(void)
                     }
                     else
                     {
-                        candidate[j].votes = 0;
+                        preferences[i][k+1];
                     }
                 }
             }
