@@ -141,10 +141,9 @@ bool vote(int voter, int rank, string name)
 void tabulate(void)
 {
     // TODO
-    for (int i = 0; i < voter_count; i++)
-    {
-        for (int j = 0; j < candidate_count; j++)
-        {
+    if (preferences[i][0] = )
+
+
             if (preferences[i][0] = )
             {
                 if (!candidate[j].eliminated)
