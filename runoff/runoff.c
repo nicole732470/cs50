@@ -153,9 +153,9 @@ void tabulate(void)
                     {
                         candidate[j].votes++;
                     }
-                    else
+                    else if (!candidate[j+1].eliminated)
                     {
-                        preferences[i][k+1];
+                        candidate[j+1].votes++;
                     }
                 }
             }
