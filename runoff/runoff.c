@@ -150,14 +150,10 @@ void tabulate(void)
                 (int j = 0; j < candidate_count; j++)
             }
             while (!candidate[j].eliminated)
+
+            if (preferences[i][k] == j)
             {
-                if (preferences[i][k] == j)
-                {
-                    if (!candidate[j].eliminated)
-                    {
-                        candidate[j].votes++;
-                    }
-                }
+                candidate[j].votes++;
             }
         }
     }
