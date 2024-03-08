@@ -141,15 +141,14 @@ bool vote(int voter, int rank, string name)
 void tabulate(void)
 {
     // TODO
-    if (preferences[i][0] = )
+    if (!candidate[j].eliminated)
+    {
+        
+    }
 
 
             if (preferences[i][0] = )
             {
-                if (!candidate[j].eliminated)
-                {
-                    candidate[j].vote++
-                }
             }
         }
 
