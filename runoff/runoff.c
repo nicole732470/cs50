@@ -1,5 +1,6 @@
 #include <cs50.h>
 #include <stdio.h>
+#include <>
 
 // Max voters and candidates
 #define MAX_VOTERS 100
