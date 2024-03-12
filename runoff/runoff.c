@@ -203,7 +203,7 @@ bool is_tie(int min)
 void eliminate(int min)
 {
     // TODO
-    for (int i = 0; i < voter_count; i++)
+    for (int i = 0; i < candidate_count; i++)
     {
         if (candidate[i].votes == min)
         {
