@@ -151,9 +151,9 @@ void tabulate(void)
                 {
                     candidate[j].votes++;
                 }
-                break;
             }
         }
+        break;
     }
 }
 
