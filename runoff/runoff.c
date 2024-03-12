@@ -153,7 +153,6 @@ void tabulate(void)
                 }
             }
         }
-        break;
     }
 }
 
