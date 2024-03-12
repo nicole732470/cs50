@@ -143,7 +143,7 @@ void tabulate(void)
     // TODO
     for (int i = 0; i < voter_count; i++)
     {
-        for (int k = 0; j < MAX_CANDIDATES; k++)
+        for (int k = 0; k < MAX_CANDIDATES; k++)
         {
             do
             {
