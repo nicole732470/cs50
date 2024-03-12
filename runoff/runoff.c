@@ -138,7 +138,6 @@ bool vote(int voter, int rank, string name)
     return false;
 }
 
-
 // Tabulate votes for non-eliminated candidates
 void tabulate(void)
 {
@@ -156,16 +155,15 @@ void tabulate(void)
     }
 }
 
-
 // Print the winner of the election, if there is one
 bool print_winner(void)
 {
     // TODO
     for (int i = 0; i < candidate_count; i++)
     {
-        if (candidates[i].votes > voter_count/2)
+        if (candidates[i].votes > voter_count / 2)
         {
-            printf("%s\n",candidates[i].name);
+            printf("%s\n", candidates[i].name);
             return true;
         }
     }
@@ -179,7 +177,7 @@ int find_min(void)
     int min = MAX_CANDIDATES;
     for (int i = 0; i < candidate_count; i++)
     {
-        if (!candidates[i] .eliminated && candidates[i].votes <= min)
+        if (!candidates[i].eliminated && candidates[i].votes <= min)
         {
             min = candidates[i].votes;
         }
@@ -193,7 +191,7 @@ bool is_tie(int min)
     // TODO
     for (int i = 0; i < candidate_count; i++)
     {
-        if (!candidates[i] .eliminated && candidates[i].votes != min)
+        if (!candidates[i].eliminated && candidates[i].votes != min)
         {
             return false;
         }
