@@ -145,16 +145,14 @@ void tabulate(void)
     {
         for (int k = 0; k < MAX_CANDIDATES; k++)
         {
-            for (int j = 0; j < candidate_count; j++)
+            if ( !candidate[preferences[i][k]].eliminated)
             {
-                if (preferences[i][k] == j && !candidate[j].eliminated)
-                {
-                    candidate[j].votes++;
-                }
+                candidate[j].votes++;
             }
         }
     }
 }
+
 
 // Print the winner of the election, if there is one
 bool print_winner(void)
