@@ -206,8 +206,11 @@ void eliminate(int min)
     for (int i = 0; i < voter_count; i++)
     {
         for (int j = 0; j < candidate_count; j++)
-        if (candidate[i].votes != min)
         {
+            if (candidate[i].votes = min)
+            {
+
+            }
 
         }
     return;
