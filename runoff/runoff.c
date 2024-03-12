@@ -148,8 +148,8 @@ void tabulate(void)
             if (!candidate[preferences[i][k]].eliminated)
             {
                 candidate[preferences[i][k]].votes++;
+                break;
             }
-            break;
         }
     }
 }
