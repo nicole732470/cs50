@@ -146,9 +146,9 @@ void tabulate(void)
     {
         for (int k = 0; k < candidate_count; k++)
         {
-            if (!candidate[preferences[i][k]].eliminated)
+            if (!candidates[preferences[i][k]].eliminated)
             {
-                candidate[preferences[i][k]].votes++;
+                candidates[preferences[i][k]].votes++;
                 break;
             }
         }
@@ -164,7 +164,7 @@ bool print_winner(void)
     {
         if (candidates[i].votes > voter_count/2)
         {
-            printf("%s\n",candidates[i].name)
+            printf("%s\n",candidates[i].name);
             return true;
         }
     }
@@ -192,7 +192,7 @@ bool is_tie(int min)
     // TODO
     for (int i = 0; i < candidate_count; i++)
     {
-        if (candidate[i].votes != min)
+        if (candidates[i].votes != min)
         {
             return false;
         }
@@ -206,9 +206,9 @@ void eliminate(int min)
     // TODO
     for (int i = 0; i < candidate_count; i++)
     {
-        if (candidate[i].votes == min)
+        if (candidates[i].votes == min)
         {
-            candidate[i].eliminated = true;
+            candidates[i].eliminated = true;
         }
     }
 }
