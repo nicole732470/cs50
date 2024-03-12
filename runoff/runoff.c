@@ -94,7 +94,7 @@ int main(int argc, string argv[])
         }
 
         // Eliminate last-place candidates
-
+        int min = find_min();
         bool tie = is_tie(min);
 
         // If tie, everyone wins
@@ -174,8 +174,8 @@ bool print_winner(void)
 int find_min(void)
 {
     // TODO
-    for (int i = 0; i < candidate_count; i++)
     int min = MAX_CANDIDATES;
+    for (int i = 0; i < candidate_count; i++)
     {
         if (candidates[i].votes <= min)
         {
