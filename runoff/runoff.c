@@ -207,7 +207,7 @@ void eliminate(int min)
     {
         if (candidate[i].votes == min)
         {
-            candidate[i].eliminated
+            candidate[i].eliminated = true;
         }
     }
 }
