@@ -209,7 +209,7 @@ void eliminate(int min)
         {
             if (candidate[preferences[i][j]].votes == min)
             {
-                candidate[preferences[i][j]]
+                candidate[preferences[i][j].eliminated]
             }
 
         }
