@@ -189,7 +189,7 @@ int find_min(void)
 bool is_tie(int min)
 {
     // TODO
-    
+
     return false;
 }
 
@@ -197,5 +197,6 @@ bool is_tie(int min)
 void eliminate(int min)
 {
     // TODO
+    
     return;
 }
