@@ -151,11 +151,11 @@ void tabulate(void)
                 {
                     if (preferences[i][k] == j)
                     {
-                    candidate[j].votes++;
+                        candidate[j].votes++;
                     }
                 }
+                while (!candidate[j].eliminated)
             }
-            while (!candidate[j].eliminated)
         }
     }
 }
