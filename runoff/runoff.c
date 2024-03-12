@@ -195,6 +195,10 @@ bool is_tie(int min)
         {
             return false;
         }
+        else
+        {
+            return true;
+        }
     }
 }
 
