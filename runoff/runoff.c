@@ -129,7 +129,7 @@ bool vote(int voter, int rank, string name)
     // TODO
     for (int i = 0; i < candidate_count; i++)
     {
-        if(strcasecmp(candidates[i].name, name) == 0)
+        if (strcasecmp(candidates[i].name, name) == 0)
         {
             preferences[voter][rank] = i;
             return true;
@@ -137,6 +137,7 @@ bool vote(int voter, int rank, string name)
     }
     return false;
 }
+
 
 // Tabulate votes for non-eliminated candidates
 void tabulate(void)
