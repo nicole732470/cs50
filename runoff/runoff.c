@@ -145,9 +145,10 @@ void tabulate(void)
     {
         for (int k = 0; k < MAX_CANDIDATES; k++)
         {
-            if ( !candidate[preferences[i][k]].eliminated)
+            if (!candidate[preferences[i][k]].eliminated)
             {
-                candidate[j].votes++;
+                candidate[preferences[i][k]].votes++;
+                break;
             }
         }
     }
