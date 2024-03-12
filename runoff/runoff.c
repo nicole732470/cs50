@@ -143,7 +143,7 @@ void tabulate(void)
     // TODO
     for (int i = 0; i < voter_count; i++)
     {
-        for (int k = 0; k < candidate; k++)
+        for (int k = 0; k < candidate_count; k++)
         {
             if (!candidate[preferences[i][k]].eliminated)
             {
@@ -209,7 +209,7 @@ void eliminate(int min)
         {
             if (candidate[preferences[i][j]].votes == min)
             {
-
+                
             }
 
         }
