@@ -145,9 +145,9 @@ void tabulate(void)
     {
         for (int k = 0; k < MAX_CANDIDATES; k++)
         {
-            do
+            for (int j = 0; j < candidate_count; j++)
             {
-                int j = 0; j < candidate_count; j++
+                do
                 if (preferences[i][k] == j)
                 {
                     candidate[j].votes++;
