@@ -148,7 +148,9 @@ void tabulate(void)
             for (int j = 0; j < candidate_count; j++)
             {
                 if (preferences[i][k] == j)
-                
+                {
+                    candidate[j].votes++;
+                }
                 do
                 {
                     if (preferences[i][k] == j)
