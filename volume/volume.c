@@ -3,6 +3,7 @@
 
 int main(int argc, char *argv[])
 {
+    float factor = atof(argv[3]);
     if (argc != 4)
     {
         printf("Usage: ./volume input.wav output.wav factor\n");
@@ -21,7 +22,10 @@ int main(int argc, char *argv[])
         printf("Could not open file.\n")
         return 1;
     }
-    
+
+
+
+
     fclose(input);
     fclose(output);
 }
