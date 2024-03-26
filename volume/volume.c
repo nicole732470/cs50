@@ -24,6 +24,8 @@ int main(int argc, char *argv[])
         return 1;
     }
 
+    uint8_t header[n];
+    
 
 
 
