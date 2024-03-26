@@ -8,5 +8,6 @@ int main(int argc, char *argv[])
         printf("Usage: ./volume input.wav output.wav factor\n");
         return 1;
     }
-    if
+
+    FILE *input = fopen(argv[1]，"r");
 }
