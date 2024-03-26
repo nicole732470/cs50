@@ -10,4 +10,10 @@ int main(int argc, char *argv[])
     }
 
     FILE *input = fopen(argv[1]，"r");
+    if(input == NULL)
+    {
+        printf("Could not open file.\n");
+        return 1;
+    }
+    
 }
