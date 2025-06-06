@@ -29,11 +29,14 @@ def main():
 
     # TODO: Check database for matching profiles
     for person in rows:
+        match = True
         for str_seq in str_list:
-            if(int(person[str_seq]) != str_counts[str_seq])
-            
-
-    return
+            if int(person[str_seq]) != str_counts[str_seq]:
+            match = False
+            break
+        if match:
+            print(person["name"])
+            return
 
 
 def longest_match(sequence, subsequence):
