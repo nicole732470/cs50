@@ -29,7 +29,7 @@ def main():
 
     # TODO: Check database for matching profiles
     for person in rows:
-        
+        for str_seq in str_list:
 
     return
 
