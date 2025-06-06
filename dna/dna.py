@@ -23,6 +23,7 @@ def main():
     str_list = reader.filenames[1:]
     # TODO: Find longest match of each STR in DNA sequence\
     str_counts = {}
+    
 
 
 
