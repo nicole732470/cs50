@@ -21,7 +21,8 @@ def main():
         sequence = sequence_file.read()
 
     # TODO: Find longest match of each STR in DNA sequence
-    str_counts
+    str_counts = {}
+    
 
     # TODO: Check database for matching profiles
 
