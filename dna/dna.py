@@ -20,7 +20,7 @@ def main():
     with open(sys.argv[2]) as sequence_file:
         sequence = sequence_file.read()
 
-
+    str_list = reader.filenames[1:]
     # TODO: Find longest match of each STR in DNA sequence\
     str_counts = {}
 
