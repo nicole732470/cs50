@@ -23,11 +23,13 @@ def main():
     str_list = reader.filenames[1:]
     # TODO: Find longest match of each STR in DNA sequence\
     str_counts = {}
-    
-
-
+    for str_seq in str_list:
+        count = longest_match(sequence, str_seq)
+        str_counts[str_seq] = count
 
     # TODO: Check database for matching profiles
+    for person in rows:
+        
 
     return
 
