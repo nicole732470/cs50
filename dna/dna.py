@@ -19,8 +19,8 @@ def main():
     # TODO: Read DNA sequence file into a variable
     with open(sys.argv[2]) as sequence_file:
         sequence = sequence_file.read()
-
-    str_list = reader.fieldnames[1:]
+        str_list = reader.fieldnames[1:]
+    
     # TODO: Find longest match of each STR in DNA sequence\
     str_counts = {}
     for str_seq in str_list:
