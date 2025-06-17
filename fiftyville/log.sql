@@ -8,15 +8,12 @@ SELECT *
 
 -- Theft of the CS50 duck took place at 10:15am at the Humphrey Street bakery.
 
-SELECT *
+SELECT * FROM people WHERE license_plate in
+[SELECT license_plate
     FROM bakery_security_logs
     WHERE year = 2024
     AND month = 7
-    AND day = 28
-    AND activity = 'exit'
-    AND hour >= 10
-    AND minute > 15
-    AND minute <= 25;
+    AND day = 28];
 
 
 SELECT *
