@@ -146,10 +146,10 @@ SELECT *
 --| 76054385       | 449774    | 2015          |
 --| 81061156       | 438727    | 2018          |
 --+----------------+-----------+---------------+
-SELECT person_id
+SELECT *
     FROM people
     WHERE id IN
-    (SELECT *
+    (SELECT person_id
     FROM bank_accounts
     WHERE account_number IN
         (SELECT account_number
@@ -159,6 +159,19 @@ SELECT person_id
             AND day = 28
             AND atm_location = 'Leggett Street'
             AND transaction_type = 'withdraw'));
+
+--+--------+---------+----------------+-----------------+---------------+
+--|   id   |  name   |  phone_number  | passport_number | license_plate |
+--+--------+---------+----------------+-----------------+---------------+
+--| 395717 | Kenny   | (826) 555-1652 | 9878712108      | 30G67EN       |
+--| 396669 | Iman    | (829) 555-5269 | 7049073643      | L93JTIZ       |
+--| 438727 | Benista | (338) 555-6650 | 9586786673      | 8X428L0       |
+--| 449774 | Taylor  | (286) 555-6063 | 1988161715      | 1106N58       |
+--| 458378 | Brooke  | (122) 555-4581 | 4408372428      | QX4YZN3       |
+--| 467400 | Luca    | (389) 555-5198 | 8496433585      | 4328GD8       |
+--| 514354 | Diana   | (770) 555-1861 | 3592750733      | 322W7JE       |
+--| 686048 | Bruce   | (367) 555-5533 | 5773159633      | 94KL13X       |
++--------+---------+----------------+-----------------+---------------+
 --| 163 | Raymond | 2024 | 7     | 28  | As the thief was leaving the bakery, they called someone who talked to them for less than a minute. In the call, I heard the thief say that they were planning to take the earliest flight out of Fiftyville tomorrow. The thief then asked the person on the other end of the phone to purchase the flight ticket. |
 SELECT *
     FROM airports
