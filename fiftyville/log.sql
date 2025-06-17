@@ -10,9 +10,17 @@ SELECT *
 -- Interviews were conducted today with three witnesses who were present at the time – each of their interview transcripts mentions the bakery.
 
 SELECT *
-    FROM bakery_security_logs
-    WHERE hour = 10
-    AND minute = 15
-    AND day = 28
+    FROM interviews
+    WHERE day = 28
     AND month = 7
-    AND year = 2024;
+    AND year = 2024；
+
+SELECT *
+    FROM bakery_security_logs
+    WHERE day = 28
+    AND month = 7
+    AND year = 2024
+    AND activity = 'exit'
+    AND hour >= 10
+    AND minute >= 15;
+
