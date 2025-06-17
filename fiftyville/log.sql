@@ -215,12 +215,17 @@ SELECT *
 
 --| 191 | Lily    | 2024 | 7     | 28  | Our neighboring courthouse has a very annoying rooster that crows loudly at 6am every day. My sons Robert and Patrick took the rooster to a city far, far away, so it may never bother us again. My sons have successfully arrived in Paris.
 
-SELECT *
-    FROM bakery_security_logs
-    WHERE day = 28
-    AND month = 7
-    AND year = 2024
-    AND activity = 'exit'
-    AND hour >= 10
-    AND minute >= 15;
 
+SELECT *
+FROM(SELECT *
+        FROM people
+        WHERE passport_number in
+             (SELECT passport_number
+             FROM passengers
+             WHERE flight_id = 36))
+    JOIN (SELECT *
+            FROM bakery_security_logs
+            WHERE year = 2024
+            AND month = 7
+            AND day = 28)
+    ON people.license_plate = bakery_security_logs.license_plate;
