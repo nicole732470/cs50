@@ -126,7 +126,7 @@ SELECT *
 SELECT *
     FROM bank_accounts
     WHERE account_number IN
-        (SELECT *
+        (SELECT account_number
             FROM atm_transactions
             WHERE year = 2024
             AND month = 7
@@ -134,6 +134,31 @@ SELECT *
             AND atm_location = 'Leggett Street'
             AND transaction_type = 'withdraw');
 
+--+----------------+-----------+---------------+
+--| account_number | person_id | creation_year |
+--+----------------+-----------+---------------+
+--| 49610011       | 686048    | 2010          |
+--| 26013199       | 514354    | 2012          |
+--| 16153065       | 458378    | 2012          |
+--| 28296815       | 395717    | 2014          |
+--| 25506511       | 396669    | 2014          |
+--| 28500762       | 467400    | 2014          |
+--| 76054385       | 449774    | 2015          |
+--| 81061156       | 438727    | 2018          |
+--+----------------+-----------+---------------+
+SELECT person_id
+    FROM people
+    WHERE id IN
+    (SELECT *
+    FROM bank_accounts
+    WHERE account_number IN
+        (SELECT account_number
+            FROM atm_transactions
+            WHERE year = 2024
+            AND month = 7
+            AND day = 28
+            AND atm_location = 'Leggett Street'
+            AND transaction_type = 'withdraw'));
 --| 163 | Raymond | 2024 | 7     | 28  | As the thief was leaving the bakery, they called someone who talked to them for less than a minute. In the call, I heard the thief say that they were planning to take the earliest flight out of Fiftyville tomorrow. The thief then asked the person on the other end of the phone to purchase the flight ticket. |
 SELECT *
     FROM airports
