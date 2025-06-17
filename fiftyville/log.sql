@@ -106,23 +106,6 @@ SELECT *
 '
 '
 
-SELECT *
-FROM(SELECT *
-        FROM people
-        WHERE passport_number in
-             (SELECT passport_number
-             FROM passengers
-             WHERE flight_id = 36)
-)AS P
-    JOIN (
-        SELECT *
-            FROM bakery_security_logs
-            WHERE year = 2024
-            AND month = 7
-            AND day = 28
-)AS B
-    ON P.license_plate = B.license_plate;
-
 
 SELECT *
 FROM
