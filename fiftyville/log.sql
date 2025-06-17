@@ -275,5 +275,5 @@ SELECT *
     AND month = 7
     AND day = 28
     AND duration < 60)
-AS B
-ON A.phone_number = B.phone_number;
+AS C
+ON A.phone_number = C.phone_number;
