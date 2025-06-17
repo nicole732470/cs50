@@ -56,7 +56,31 @@ SELECT *
 --| 53 | 8                 | 9                      | 2024 | 7     | 29  | 15   | 20     |
 --| 18 | 8                 | 6                      | 2024 | 7     | 29  | 16   | 0      |
 --+----+-------------------+------------------------+------+-------+-----+------+--------+
+SELECT *
+    FROM airports
+    WHERE id = 4;
+--+----+--------------+-------------------+---------------+
+--| id | abbreviation |     full_name     |     city      |
+--+----+--------------+-------------------+---------------+
+--| 4  | LGA          | LaGuardia Airport | New York City |
+--+----+--------------+-------------------+---------------+
+SELECT *
+    FROM phone_calls
+    WHERE year = 2024
+    AND month = 7
+    AND day = 28
+    AND duration < 60;
 
+CREATE TABLE phone_calls (
+    id INTEGER,
+    caller TEXT,
+    receiver TEXT,
+    year INTEGER,
+    month INTEGER,
+    day INTEGER,
+    duration INTEGER,
+    PRIMARY KEY(id)
+);
 
 --| 191 | Lily    | 2024 | 7     | 28  | Our neighboring courthouse has a very annoying rooster that crows loudly at 6am every day. My sons Robert and Patrick took the rooster to a city far, far away, so it may never bother us again. My sons have successfully arrived in Paris.
 
