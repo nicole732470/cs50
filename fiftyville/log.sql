@@ -22,27 +22,6 @@ SELECT *
 
 -- 10:25内离开，早上去了atm，不到一分钟的电话，最早的一班飞机
 
-SELECT *
-    FROM atm_transactions
-    WHERE year = 2024
-    AND month = 7
-    AND day = 28
-    AND atm_location = 'Leggett Street'
-    AND transaction_type = 'withdraw';
-
-
-SELECT *
-    FROM bank_accounts
-    WHERE account_number IN
-        (SELECT account_number
-            FROM atm_transactions
-            WHERE year = 2024
-            AND month = 7
-            AND day = 28
-            AND atm_location = 'Leggett Street'
-            AND transaction_type = 'withdraw');
-
-
 
 SELECT *
     FROM people
@@ -171,5 +150,5 @@ SELECT *
 AS C
 ON A.phone_number = C.caller;
 
-SELECT * from people where phone_number in ('(375) 555-8161','(676) 555-6554');
+
 
