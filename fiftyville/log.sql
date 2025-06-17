@@ -123,6 +123,17 @@ SELECT *
 --| 313 | 81061156       | 2024 | 7     | 28  | Leggett Street | withdraw         | 30     |
 --| 336 | 26013199       | 2024 | 7     | 28  | Leggett Street | withdraw         | 35     |
 --+-----+----------------+------+-------+-----+----------------+------------------+--------+
+SELECT *
+    FROM bank_accounts
+    WHERE account_number IN
+        (SELECT *
+            FROM atm_transactions
+            WHERE year = 2024
+            AND month = 7
+            AND day = 28
+            AND atm_location = 'Leggett Street'
+            AND transaction_type = 'withdraw');
+
 --| 163 | Raymond | 2024 | 7     | 28  | As the thief was leaving the bakery, they called someone who talked to them for less than a minute. In the call, I heard the thief say that they were planning to take the earliest flight out of Fiftyville tomorrow. The thief then asked the person on the other end of the phone to purchase the flight ticket. |
 SELECT *
     FROM airports
