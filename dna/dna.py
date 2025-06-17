@@ -16,10 +16,11 @@ def main():
         for row in reader:
             rows.append(row)
 
+    str_list = reader.fieldnames[1:]
+
     # TODO: Read DNA sequence file into a variable
     with open(sys.argv[2]) as sequence_file:
         sequence = sequence_file.read()
-        str_list = reader.fieldnames[1:]
 
     # TODO: Find longest match of each STR in DNA sequence\
     str_counts = {}
@@ -32,12 +33,12 @@ def main():
         match = True
         for str_seq in str_list:
             if int(person[str_seq]) != str_counts[str_seq]:
-            match = False
-            break
+                match = False
+                break
         if match:
             print(person["name"])
             return
-
+    print("No match")
 
 def longest_match(sequence, subsequence):
     """Returns length of longest run of subsequence in sequence."""

@@ -1,0 +1,2 @@
+AVG(energy + valence + danceability )
+using listening times as weight
