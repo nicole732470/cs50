@@ -108,38 +108,41 @@ SELECT *
 
 
 SELECT *
-FROM
-(
-SELECT *
-FROM(SELECT *
-        FROM people
-        WHERE passport_number in
-             (SELECT passport_number
-             FROM passengers
-             WHERE flight_id = 36)
-)AS P
+    FROM
+    (
+    SELECT *
+        FROM(SELECT *
+            FROM people
+            WHERE passport_number in
+                (SELECT passport_number
+                    FROM passengers
+                    WHERE flight_id = 36)
+    )AS P
     JOIN (
         SELECT *
-    FROM bakery_security_logs
-    WHERE year = 2024
-    AND month = 7
-    AND day = 28
-    AND activity = 'exit'
-    AND hour >= 10
-    AND minute > 15
-    AND minute <= 25
-)AS B
+            FROM bakery_security_logs
+            WHERE year = 2024
+            AND month = 7
+            AND day = 28
+            AND activity = 'exit'
+            AND hour >= 10
+            AND minute > 15
+            AND minute <= 25
+    )AS B
     ON P.license_plate = B.license_plate
-)
+    )
+
 AS A
+
 JOIN(
-SELECT *
-    FROM phone_calls
-    WHERE year = 2024
-    AND month = 7
-    AND day = 28
-    AND duration < 60)
+    SELECT *
+        FROM phone_calls
+        WHERE year = 2024
+        AND month = 7
+        AND day = 28
+        AND duration < 60)
 AS C
+
 ON A.phone_number = C.caller;
 
 
