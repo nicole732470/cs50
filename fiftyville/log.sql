@@ -18,6 +18,7 @@ SELECT *
     AND minute > 15
     AND minute <= 25;
 
+
 SELECT *
     FROM interviews
     WHERE day = 28
@@ -114,7 +115,11 @@ FROM(SELECT *
              WHERE flight_id = 36)
 )AS P
     JOIN (
-        
+        SELECT *
+            FROM bakery_security_logs
+            WHERE year = 2024
+            AND month = 7
+            AND day = 28
 )AS B
     ON P.license_plate = B.license_plate;
 
@@ -132,10 +137,14 @@ FROM(SELECT *
 )AS P
     JOIN (
         SELECT *
-            FROM bakery_security_logs
-            WHERE year = 2024
-            AND month = 7
-            AND day = 28
+    FROM bakery_security_logs
+    WHERE year = 2024
+    AND month = 7
+    AND day = 28
+    AND activity = 'exit'
+    AND hour >= 10
+    AND minute > 15
+    AND minute <= 25
 )AS B
     ON P.license_plate = B.license_plate
 )
