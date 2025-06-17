@@ -29,7 +29,17 @@ SELECT *
     AND day = 28
     AND atm_location = 'Leggett Street'
     AND transaction_type = 'withdraw';
-
+--| id  | account_number | year | month | day |  atm_location  | transaction_type | amount |
+--+-----+----------------+------+-------+-----+----------------+------------------+--------+
+--| 246 | 28500762       | 2024 | 7     | 28  | Leggett Street | withdraw         | 48     |
+--| 264 | 28296815       | 2024 | 7     | 28  | Leggett Street | withdraw         | 20     |
+--| 266 | 76054385       | 2024 | 7     | 28  | Leggett Street | withdraw         | 60     |
+--| 267 | 49610011       | 2024 | 7     | 28  | Leggett Street | withdraw         | 50     |
+--| 269 | 16153065       | 2024 | 7     | 28  | Leggett Street | withdraw         | 80     |
+--| 288 | 25506511       | 2024 | 7     | 28  | Leggett Street | withdraw         | 20     |
+--| 313 | 81061156       | 2024 | 7     | 28  | Leggett Street | withdraw         | 30     |
+--| 336 | 26013199       | 2024 | 7     | 28  | Leggett Street | withdraw         | 35     |
+--+-----+----------------+------+-------+-----+----------------+------------------+--------+
 --| 163 | Raymond | 2024 | 7     | 28  | As the thief was leaving the bakery, they called someone who talked to them for less than a minute. In the call, I heard the thief say that they were planning to take the earliest flight out of Fiftyville tomorrow. The thief then asked the person on the other end of the phone to purchase the flight ticket. |
 SELECT *
     FROM airports
