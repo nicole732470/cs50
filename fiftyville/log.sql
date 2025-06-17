@@ -246,3 +246,34 @@ FROM(SELECT *
 --| 560886 | Kelsey | (499) 555-9472 | 8294398571      | 0NTHK55       | 267 | 2024 | 7     | 28  | 10   | 23     | exit     | 0NTHK55       |
 --| 449774 | Taylor | (286) 555-6063 | 1988161715      | 1106N58       | 268 | 2024 | 7     | 28  | 10   | 35     | exit     | 1106N58       |
 --+--------+--------+----------------+-----------------+---------------+-----+------+-------+-----+------+--------+----------+---------------+
+
+SELECT *
+FROM
+(
+SELECT *
+FROM(SELECT *
+        FROM people
+        WHERE passport_number in
+             (SELECT passport_number
+             FROM passengers
+             WHERE flight_id = 36)
+)AS P
+    JOIN (
+        SELECT *
+            FROM bakery_security_logs
+            WHERE year = 2024
+            AND month = 7
+            AND day = 28
+)AS B
+    ON P.license_plate = B.license_plate
+)
+AS A
+JOIN(
+SELECT *
+    FROM phone_calls
+    WHERE year = 2024
+    AND month = 7
+    AND day = 28
+    AND duration < 60)
+AS B
+ON A.phone_number = B.phone_number;
