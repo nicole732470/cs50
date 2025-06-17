@@ -341,3 +341,48 @@ ON A.phone_number = C.caller;
 --| 560886 | Kelsey | (499) 555-9472 | 8294398571      | 0NTHK55       | 267  | 2024 | 7     | 28  | 10   | 23     | exit     | 0NTHK55         | 224 | (499) 555-9472 | (892) 555-8872 | 2024 | 7     | 28  | 36       |
 --| 449774 | Taylor | (286) 555-6063 | 1988161715      | 1106N58       | 268  | 2024 | 7     | 28  | 10   | 35     | exit     | 1106N58         | 254 | (286) 555-6063 | (676) 555-6554 | 2024 | 7     | 28  | 43       |
 --+--------+--------+----------------+-----------------+---------------+------+------+-------+-----+------+--------+----------+-----------------+-----+----------------+----------------+------+-------+-----+----------+
+
+SELECT *
+    FROM（SELECT name
+    FROM people
+    WHERE id IN
+    (SELECT person_id
+    FROM bank_accounts
+    WHERE account_number IN
+        (SELECT account_number
+            FROM atm_transactions
+            WHERE year = 2024
+            AND month = 7
+            AND day = 28
+            AND atm_location = 'Leggett Street'
+            AND transaction_type = 'withdraw'))）
+AS D JOIN
+
+（SELECT name FROM (SELECT * FROM(SELECT *
+        FROM people
+        WHERE passport_number in
+             (SELECT passport_number
+             FROM passengers
+             WHERE flight_id = 36)
+)AS P
+    JOIN (
+        SELECT *
+            FROM bakery_security_logs
+            WHERE year = 2024
+            AND month = 7
+            AND day = 28
+)AS B
+    ON P.license_plate = B.license_plate
+)
+AS A
+JOIN(
+SELECT name
+    FROM phone_calls
+    WHERE year = 2024
+    AND month = 7
+    AND day = 28
+    AND duration < 60)
+AS C
+ON A.phone_number = C.caller）
+AS E
+ON D.name = E.name;
