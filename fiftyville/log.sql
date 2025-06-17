@@ -7,8 +7,6 @@ SELECT *
     AND day = 28;
 
 -- Theft of the CS50 duck took place at 10:15am at the Humphrey Street bakery.
--- Interviews were conducted today with three witnesses who were present at the time
--- – each of their interview transcripts mentions the bakery.
 
 SELECT *
     FROM bakery_security_logs
@@ -22,17 +20,7 @@ SELECT *
     AND month = 7
     AND year = 2024;
 
---| id  |  name   | year | month | day |                                                                                                                                                     transcript                                                                                                                                                      |
---+-----+---------+------+-------+-----+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
---| 158 | Jose    | 2024 | 7     | 28  | “Ah,” said he, “I forgot that I had not seen you for some weeks. It is a little souvenir from the King of Bohemia in return for my assistance in the case of the Irene Adler papers.”                                                                                                                               |
---| 159 | Eugene  | 2024 | 7     | 28  | “I suppose,” said Holmes, “that when Mr. Windibank came back from France he was very annoyed at your having gone to the ball.”                                                                                                                                                                                      |
---| 160 | Barbara | 2024 | 7     | 28  | “You had my note?” he asked with a deep harsh voice and a strongly marked German accent. “I told you that I would call.” He looked from one to the other of us, as if uncertain which to address.                                                                                                                   |
---| 161 | Ruth    | 2024 | 7     | 28  |
--- Sometime within ten minutes of the theft, I saw the thief get into a car in the bakery parking lot and drive away.
--- If you have security footage from the bakery parking lot, you might want to look for cars that left the parking lot in that time frame.                                                          |
---| 162 | Eugene  | 2024 | 7     | 28  |
--- I don't know the thief's name, but it was someone I recognized.
--- Earlier this morning, before I arrived at Emma's bakery, I was walking by the ATM on Leggett Street and saw the thief there withdrawing some money.                                                                                                 |
+-- 10:25内离开，早上去了atm，不到一分钟的电话，最早的一班飞机
 
 SELECT *
     FROM atm_transactions
@@ -41,17 +29,8 @@ SELECT *
     AND day = 28
     AND atm_location = 'Leggett Street'
     AND transaction_type = 'withdraw';
---| id  | account_number | year | month | day |  atm_location  | transaction_type | amount |
---+-----+----------------+------+-------+-----+----------------+------------------+--------+
---| 246 | 28500762       | 2024 | 7     | 28  | Leggett Street | withdraw         | 48     |
---| 264 | 28296815       | 2024 | 7     | 28  | Leggett Street | withdraw         | 20     |
---| 266 | 76054385       | 2024 | 7     | 28  | Leggett Street | withdraw         | 60     |
---| 267 | 49610011       | 2024 | 7     | 28  | Leggett Street | withdraw         | 50     |
---| 269 | 16153065       | 2024 | 7     | 28  | Leggett Street | withdraw         | 80     |
---| 288 | 25506511       | 2024 | 7     | 28  | Leggett Street | withdraw         | 20     |
---| 313 | 81061156       | 2024 | 7     | 28  | Leggett Street | withdraw         | 30     |
---| 336 | 26013199       | 2024 | 7     | 28  | Leggett Street | withdraw         | 35     |
---+-----+----------------+------+-------+-----+----------------+------------------+--------+
+
+
 SELECT *
     FROM bank_accounts
     WHERE account_number IN
@@ -63,18 +42,8 @@ SELECT *
             AND atm_location = 'Leggett Street'
             AND transaction_type = 'withdraw');
 
---+----------------+-----------+---------------+
---| account_number | person_id | creation_year |
---+----------------+-----------+---------------+
---| 49610011       | 686048    | 2010          |
---| 26013199       | 514354    | 2012          |
---| 16153065       | 458378    | 2012          |
---| 28296815       | 395717    | 2014          |
---| 25506511       | 396669    | 2014          |
---| 28500762       | 467400    | 2014          |
---| 76054385       | 449774    | 2015          |
---| 81061156       | 438727    | 2018          |
---+----------------+-----------+---------------+
+
+
 SELECT *
     FROM people
     WHERE id IN
@@ -89,23 +58,8 @@ SELECT *
             AND atm_location = 'Leggett Street'
             AND transaction_type = 'withdraw'));
 
---+--------+---------+----------------+-----------------+---------------+
---|   id   |  name   |  phone_number  | passport_number | license_plate |
---+--------+---------+----------------+-----------------+---------------+
---| 395717 | Kenny   | (826) 555-1652 | 9878712108      | 30G67EN       |
---| 396669 | Iman    | (829) 555-5269 | 7049073643      | L93JTIZ       |
---| 438727 | Benista | (338) 555-6650 | 9586786673      | 8X428L0       |
---| 449774 | Taylor  | (286) 555-6063 | 1988161715      | 1106N58       |
---| 458378 | Brooke  | (122) 555-4581 | 4408372428      | QX4YZN3       |
---| 467400 | Luca    | (389) 555-5198 | 8496433585      | 4328GD8       |
---| 514354 | Diana   | (770) 555-1861 | 3592750733      | 322W7JE       |
---| 686048 | Bruce   | (367) 555-5533 | 5773159633      | 94KL13X       |
---+--------+---------+----------------+-----------------+---------------+
 
---| 163 | Raymond | 2024 | 7     | 28  | As the thief was leaving the bakery,
---they called someone who talked to them for less than a minute.
---In the call, I heard the thief say that they were planning to take the earliest flight out of Fiftyville tomorrow.
---The thief then asked the person on the other end of the phone to purchase the flight ticket. |
+
 
 SELECT *
     FROM airports
@@ -124,29 +78,13 @@ SELECT *
     AND day = 29
     ORDER BY hour ASC;
 
---| id | origin_airport_id | destination_airport_id | year | month | day | hour | minute |
---+----+-------------------+------------------------+------+-------+-----+------+--------+
---| 36 | 8                 | 4                      | 2024 | 7     | 29  | 8    | 20     |
---| 43 | 8                 | 1                      | 2024 | 7     | 29  | 9    | 30     |
---| 23 | 8                 | 11                     | 2024 | 7     | 29  | 12   | 15     |
---| 53 | 8                 | 9                      | 2024 | 7     | 29  | 15   | 20     |
---| 18 | 8                 | 6                      | 2024 | 7     | 29  | 16   | 0      |
---+----+-------------------+------------------------+------+-------+-----+------+--------+
+
+
 SELECT *
     FROM passengers
     WHERE flight_id = 36;
---+-----------+-----------------+------+
---| flight_id | passport_number | seat |
---+-----------+-----------------+------+
---| 36        | 7214083635      | 2A   |
---| 36        | 1695452385      | 3B   |
---| 36        | 5773159633      | 4A   |
---| 36        | 1540955065      | 5C   |
---| 36        | 8294398571      | 6C   |
---| 36        | 1988161715      | 6D   |
---| 36        | 9878712108      | 7A   |
---| 36        | 8496433585      | 7B   |
---+-----------+-----------------+------+
+
+
 
 SELECT *
     FROM people
