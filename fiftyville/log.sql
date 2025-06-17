@@ -289,5 +289,5 @@ ON A.phone_number = C.caller;
 --| 686048 | Bruce   | (367) 555-5533 | 5773159633      | 94KL13X       |
 --+--------+---------+----------------+-----------------+---------------+
 
-SELECT * from people where phone_number in ['(375) 555-8161','(676) 555-6554'];
+SELECT * from people where phone_number in ('(375) 555-8161','(676) 555-6554');
 
