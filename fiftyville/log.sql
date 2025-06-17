@@ -101,7 +101,12 @@ SELECT *
 --| 514354 | Diana   | (770) 555-1861 | 3592750733      | 322W7JE       |
 --| 686048 | Bruce   | (367) 555-5533 | 5773159633      | 94KL13X       |
 --+--------+---------+----------------+-----------------+---------------+
---| 163 | Raymond | 2024 | 7     | 28  | As the thief was leaving the bakery, they called someone who talked to them for less than a minute. In the call, I heard the thief say that they were planning to take the earliest flight out of Fiftyville tomorrow. The thief then asked the person on the other end of the phone to purchase the flight ticket. |
+
+--| 163 | Raymond | 2024 | 7     | 28  | As the thief was leaving the bakery,
+--they called someone who talked to them for less than a minute.
+--In the call, I heard the thief say that they were planning to take the earliest flight out of Fiftyville tomorrow.
+--The thief then asked the person on the other end of the phone to purchase the flight ticket. |
+
 SELECT *
     FROM airports
     WHERE city = 'Fiftyville';
