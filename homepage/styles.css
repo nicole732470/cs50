@@ -1,0 +1,8 @@
+h1{
+    color: tomato;
+    font-weight: bold;
+    background-color:pink;
+    flex-basis: 100%;
+    cursor: pointer;
+}
+
