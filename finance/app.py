@@ -37,7 +37,7 @@ def index():
     """Show portfolio of stocks"""
     symbol = db.execute("SELECT symbol FROM buy WHERE user_id = ?", user_id)
     shares = db.execute("SELECT shares FROM buy WHERE user_id = ?", user_id)
-    price = db.execute("SELECT price FROM buy WHERE user_id = ?", user_id)
+    data_realtime = lookup(symbol)
     return render_template("index.html")
 
 
