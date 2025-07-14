@@ -35,10 +35,8 @@ def after_request(response):
 @login_required
 def index():
     """Show portfolio of stocks"""
-    if request.method == "GET":
-        return render_template("login.html")
+    
 
-    else:
         return render_template("index.html")
 
 
