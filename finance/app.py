@@ -58,15 +58,16 @@ def buy():
 
         symbol = request.form.get("symbol")
         data = lookup(symbol)
-        price = data["price"]
-        shares = request.form.get("shares")
-        user_id = session.get("user_id")
-        result = db.execute("SELECT cash FROM users WHERE id = ?", user_id)
-        cash = (result[0]["cash"]),2
-
         if data == None:
             return apology("INVALID SYMBOL",400)
-        elif not shares.isdigit() or int (shares) <= 0:
+        else:
+            price = data["price"]
+            shares = request.form.get("shares")
+            user_id = session.get("user_id")
+            result = db.execute("SELECT cash FROM users WHERE id = ?", user_id)
+            cash = result[0]["cash"]
+
+        if not shares.isdigit() or int (shares) <= 0:
             return apology("must be a positive integer", 400)
         elif cash < price * int(shares):
             return apology("can't afford", 400)
