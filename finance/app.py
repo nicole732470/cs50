@@ -42,7 +42,7 @@ def index():
     data_realtime = lookup(symbol)
     price_realtime = data_realtime["price"]
     total = round((price * shares),2)
-    cash = 
+    cash = db.execute("SELECT cash FROM user WHERE user_id = ?", user_id)[0]["cash"]
     return render_template("index.html",symbol = symbol, shares = shares, price = price, total = total)
 
 
