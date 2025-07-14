@@ -44,7 +44,7 @@ def index():
     total = round((price * shares),2)
     cash = db.execute("SELECT cash FROM users WHERE id = ?", user_id)[0]["cash"]
     sum = total + cash
-    return render_template("index.html",symbol = symbol, shares = shares, price = price, total = total)
+    return render_template("index.html",symbol = symbol, shares = shares, price = price, total = total, cash = cash, sum = sum)
 
 
 @app.route("/buy", methods=["GET", "POST"])
@@ -59,7 +59,7 @@ def buy():
         shares = request.form.get("shares")
         user_id = session.get("user_id")
         result = db.execute("SELECT cash FROM users WHERE id = ?", user_id)
-        cash = result[0]["cash"]
+        cash = (result[0]["cash"]),2
 
         if data == None:
             return apology("INVALID SYMBOL",400)
@@ -68,7 +68,7 @@ def buy():
         elif cash < price * int(shares):
             return apology("can't afford", 400)
         else:
-            cash_new = cash - price * int(shares)
+            cash_new = round((cash - price * int(shares)),2)
             db.execute("UPDATE users SET cash = ? WHERE id = ?", cash_new, user_id)
             db.execute("INSERT INTO buy(user_id, symbol, shares, price) VALUES(?, ?, ?, ?)",
                        user_id, symbol, int(shares), price)
