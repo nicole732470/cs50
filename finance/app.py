@@ -38,9 +38,11 @@ def index():
     user_id = session.get("user_id")
     symbol = db.execute("SELECT symbol FROM buy WHERE user_id = ?", user_id)[0]["symbol"]
     shares = db.execute("SELECT shares FROM buy WHERE user_id = ?", user_id)[0]["shares"]
-    data = lookup(symbol)
-    price = data["price"]
+    price =  db.execute("SELECT price FROM buy WHERE user_id = ?", user_id)[0]["price"]
+    data_realtime = lookup(symbol)
+    price_realtime = data_realtime["price"]
     total = round((price * shares),2)
+    cash = 
     return render_template("index.html",symbol = symbol, shares = shares, price = price, total = total)
 
 
