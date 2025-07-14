@@ -39,7 +39,7 @@ def index():
     symbol = db.execute("SELECT symbol FROM buy WHERE user_id = ?", user_id)[0]["symbol"]
     shares = db.execute("SELECT shares FROM buy WHERE user_id = ?", user_id)[0]["shares"]
     price = db.execute("SELECT price FROM buy WHERE user_id = ?", user_id)[0]["price"]
-    total = price * shares
+    total = round((price * shares),2)
     return render_template("index.html",symbol = symbol, shares = shares, price = price, total = total)
 
 
