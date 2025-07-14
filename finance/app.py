@@ -40,11 +40,14 @@ def index():
     shares = db.execute("SELECT shares FROM buy WHERE user_id = ?", user_id)[0]["shares"]
     price =  db.execute("SELECT price FROM buy WHERE user_id = ?", user_id)[0]["price"]
     data_realtime = lookup(symbol)
-    price_realtime = data_realtime["price"]
-    total = round((price * shares),2)
-    cash = db.execute("SELECT cash FROM users WHERE id = ?", user_id)[0]["cash"]
-    sum = total + cash
-    return render_template("index.html",symbol = symbol, shares = shares, price = price, total = total, cash = cash, sum = sum)
+    if not data_realtime:
+        return apology("INVALID SYMBOL",400)
+    else:
+        price_realtime = data_realtime["price"]
+        total = round((price * shares),2)
+        cash = db.execute("SELECT cash FROM users WHERE id = ?", user_id)[0]["cash"]
+        sum = total + cash
+        return render_template("index.html",symbol = symbol, shares = shares, price = price, total = total, cash = cash, sum = sum)
 
 
 @app.route("/buy", methods=["GET", "POST"])
