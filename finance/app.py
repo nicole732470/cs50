@@ -36,11 +36,10 @@ def after_request(response):
 def index():
     """Show portfolio of stocks"""
     user_id = session.get("user_id")
-    symbol = db.execute("SELECT symbol FROM buy WHERE user_id = ?", user_id)
-    shares = db.execute("SELECT shares FROM buy WHERE user_id = ?", user_id)
-    price = db.execute("SELECT price FROM buy WHERE user_id = ?", user_id)
-    total = price * int(shares)
-
+    symbol = db.execute("SELECT symbol FROM buy WHERE user_id = ?", user_id)[0]["symbol"]
+    shares = db.execute("SELECT shares FROM buy WHERE user_id = ?", user_id)[0]["shares"]
+    price = db.execute("SELECT price FROM buy WHERE user_id = ?", user_id)[0]["price"]
+    total = price * shares
     return render_template("index.html")
 
 
