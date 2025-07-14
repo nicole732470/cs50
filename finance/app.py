@@ -68,7 +68,7 @@ def buy():
         elif cash < price * int(shares):
             return apology("can't afford", 400)
         else:
-            cash_new = round((cash - price * int(shares)),2)
+            cash_new = cash - price * int(shares)
             db.execute("UPDATE users SET cash = ? WHERE id = ?", cash_new, user_id)
             db.execute("INSERT INTO buy(user_id, symbol, shares, price) VALUES(?, ?, ?, ?)",
                        user_id, symbol, int(shares), price)
