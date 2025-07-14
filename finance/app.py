@@ -76,7 +76,7 @@ def buy():
             db.execute("UPDATE users SET cash = ? WHERE id = ?", cash_new, user_id)
             db.execute("INSERT INTO buy(user_id, symbol, shares, price) VALUES(?, ?, ?, ?)",
                        user_id, symbol, int(shares), price)
-            return render_template("index.html")
+            return render_template("index.html", cash = cash_new)
 
     else:
         return render_template("buy.html")
