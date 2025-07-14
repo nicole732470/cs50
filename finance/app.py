@@ -58,7 +58,6 @@ def buy():
 
         symbol = request.form.get("symbol")
         data = lookup(symbol)
-        print(data)
         price = data["price"]
         shares = request.form.get("shares")
         user_id = session.get("user_id")
