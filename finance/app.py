@@ -38,6 +38,7 @@ def index():
     symbol = db.execute("SELECT symbol FROM buy WHERE user_id = ?", user_id)
     shares = db.execute("SELECT shares FROM buy WHERE user_id = ?", user_id)
     data_realtime = lookup(symbol)
+    price_realtime = data_realtime["price"]
     return render_template("index.html")
 
 
