@@ -40,7 +40,7 @@ def index():
     shares = db.execute("SELECT shares FROM buy WHERE user_id = ?", user_id)[0]["shares"]
     price = db.execute("SELECT price FROM buy WHERE user_id = ?", user_id)[0]["price"]
     total = price * shares
-    return render_template("index.html")
+    return render_template("index.html",symbol = symbol)
 
 
 @app.route("/buy", methods=["GET", "POST"])
